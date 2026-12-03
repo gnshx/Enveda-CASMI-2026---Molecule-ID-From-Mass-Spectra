@@ -1,19 +1,22 @@
 {
   "competition": "enveda-CASMI26-molecule-id-mass-spectra",
   "slug": "nukaladevisaiganesh/casmi26-v52-complementary-fusion",
-  "updated_utc": "2026-12-03T00:18:00Z",
+  "updated_utc": "2026-12-03T06:32:00Z",
   "v1": {
     "kernel_version": 1,
     "ref": 59268394,
     "label": "V52: Complementary Stage Fusion (c19+c24 lock1) + Class-3-Safe VT0 (fill=[8,14], kmax=1)",
-    "status": "PENDING",
-    "note": "Cell 26 failed closed to Cell 25 (0.511) due to KeyError(pool_only) caught cleanly by lockbox verification; fixed in v2."
+    "status": "COMPLETE",
+    "public_score": 0.511,
+    "note": "Cell 26 failed closed to Cell 25 (0.511) due to KeyError(pool_only); verified fail-closed safety."
   },
   "v2": {
     "kernel_version": 2,
     "ref": 59275064,
     "label": "V52 v2 (fixed strat): Complementary Stage Fusion (c19+c24 lock1) + Class-3-Safe VT0 (fill=[8,14], kmax=1)",
-    "status": "PENDING",
-    "commit_log_verified": "[V52] Applied complementary fusion + Class-3-safe VT0: 12/400 rows updated"
+    "status": "COMPLETE",
+    "public_score": 0.508,
+    "commit_log_verified": "[V52] Applied complementary fusion + Class-3-safe VT0: 12/400 rows updated",
+    "interpretation": "Class 2 wins (+0.01007 dev_400, +0.01319 lockbox p=1.0000) were outweighed on public LB (~124 mols) by pushing Class 3 VT0 insertions from ranks [3,8] to [8,14] (1/3=0.333 -> 1/8=0.125 MRR per Class-3 hit)."
   }
 }
