@@ -1,0 +1,76 @@
+{
+  "generated_at_utc": "2026-11-28T11:58:00Z",
+  "pulled_notebooks": {
+    "koushikrudra/lb-0-511-casmi-v80": {
+      "version": 1,
+      "file": "public_baselines/koushik_v80/lb-0-511-casmi-v80.ipynb",
+      "sha256": "461ac0b6c679ff7ea3c5a985f6d41102fcb2dd51cbcee956edbce5463b23db0e",
+      "commit_mode": "fast",
+      "nist_clean": true,
+      "uses_npf": false,
+      "uses_kmax1": true
+    },
+    "ozertuu/casmi26-from-peaks-to-structures": {
+      "version": 145,
+      "file": "public_baselines/ozertuu_peaks/casmi26-from-peaks-to-structures.ipynb",
+      "sha256": "ccb7bdf91f56d10f6b34c9d927d3ff109ddebb3a55a642906acc8a93e3d99522",
+      "commit_mode": "fast",
+      "nist_clean": true,
+      "uses_npf": true,
+      "uses_kmax1": true
+    },
+    "alexchilton/casmi26-0-511-what-moved-the-board-77-arms": {
+      "version": 11,
+      "file": "public_baselines/alexchilton_77arms/casmi26-0-511-what-moved-the-board-77-arms.ipynb",
+      "sha256": "aa7c6ad63948537955d4bb8f146c25b20c201d023373d153debcca102ff5a307",
+      "commit_mode": "smoke",
+      "nist_clean": true,
+      "uses_npf": true,
+      "uses_kmax1": true,
+      "confirmed_kaggle_submission": 59029061,
+      "confirmed_kaggle_score": 0.511
+    },
+    "lucifer19/ionwraith-v11-evidence-guided-molecule-id": {
+      "version": 23,
+      "file": "public_baselines/lucifer_ionwraith/ionwraith-v11-evidence-guided-molecule-id.ipynb",
+      "sha256": "9010eb2d52d712a5a5728c5f075b0f4e4565c9470b36a0aebfdcee6d9e28d9c1",
+      "commit_mode": "fast",
+      "nist_clean": true,
+      "uses_npf": false,
+      "uses_kmax1": true
+    },
+    "jiyuhao1213/casmi26-v168-kmax1-npf": {
+      "version": 1,
+      "file": "public_baselines/jiyuhao_v168/casmi26-v168-kmax1-npf.ipynb",
+      "sha256": "fdc8b56f50cd5d29691e3ad2e529d9f3350574a68b581fdd15bf034f488ddfc6",
+      "commit_mode": "fast",
+      "nist_clean": true,
+      "uses_npf": true,
+      "uses_kmax1": true,
+      "note": "Attaches takumuhata/casmi26-extlib (CC0) & nakhun/casmi26-extlib2 (Other) with EXTLIB_NIST_CLEAN=True"
+    },
+    "kozykappa/casmi26-from-0-501-to-0-511-npx-e180x-vt": {
+      "version": 9,
+      "file": "public_baselines/kozykappa_0511/casmi26-from-0-501-to-0-511-npx-e180x-vt.ipynb",
+      "sha256": "1ce6058f70fdc660c0b4f7e8a21883954f11c5fe4af60c0db7842dc6b27d1205",
+      "commit_mode": "fast",
+      "nist_clean": true,
+      "uses_npf": false,
+      "uses_kmax1": true
+    },
+    "popwenman/casmi26-scorer-train-v80": {
+      "version": 1,
+      "file": "public_baselines/popwenman_v80/casmi26-scorer-train-v80.py",
+      "sha256": "580e9955f47799f3307704303993db4d3c17270610a0a1e8bc4d4274c259979a"
+    }
+  },
+  "pinned_model_hashes": {
+    "popwenman_v80_final_model.pt": "c08d2101154d057890de088be63834eb622468892a3b842512fdc5a65e02ff46",
+    "popwenman_v80_best_val_model.pt": "f7e2383fe5fc0cc85e7333d308bc7201144574f2eef6b59000570d171e0758a7",
+    "scorer_v2_final_model.pt": "c08d2101154d057890de088be63834eb622468892a3b842512fdc5a65e02ff46",
+    "x1full_final_model.pt": "67dcec2aafe2020abf4e2d1f8ac489ca5b22c3266cd691a89cb2976f63cd8a15",
+    "fr3to25_fr_model.pt": "4888123625bfff8b56ee631b4048a402c5620ab5e7d403132de39814687443df",
+    "fpnet_fold0.pt": "ddf6eaaa8e541a16e3f0357ed30f0346e529054f75d5619aedb6024dcb1bd7f0"
+  },
+  "key_finding_v80_equals_scorer_v2": true
+}

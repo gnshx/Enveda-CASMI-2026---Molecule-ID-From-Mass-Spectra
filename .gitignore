@@ -39,3 +39,7 @@ logs/
 train_local/cache_full/
 datasets/
 research_kernels/
+
+# Local Phase 2 venv and raw run caches
+.venv_v42/
+experiments/phase2_runs/

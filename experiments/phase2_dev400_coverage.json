@@ -1,0 +1,27 @@
+{
+  "elapsed_s": 332.69,
+  "n_molecules": 394,
+  "oracle_any_known_db": 394,
+  "oracle_including_vt0": 394,
+  "in_train_ref": 0,
+  "in_pool": 394,
+  "in_pubchem_10ppm": 369,
+  "in_np_table": 185,
+  "in_gnps_ext": 29,
+  "in_massbank_harm": 80,
+  "in_vt0_for_uncovered": 0,
+  "discovery_class_counts": {
+    "Class2_known_db_no_train_spec": 394
+  },
+  "by_stratum": {
+    "enveda180_timstof": {
+      "Class2_known_db_no_train_spec": 199
+    },
+    "enveda_np_timstof": {
+      "Class2_known_db_no_train_spec": 18
+    },
+    "np_public_libs": {
+      "Class2_known_db_no_train_spec": 177
+    }
+  }
+}

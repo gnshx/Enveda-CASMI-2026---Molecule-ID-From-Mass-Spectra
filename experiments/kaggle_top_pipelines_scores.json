@@ -1,0 +1,44 @@
+{
+  "competition": "enveda-CASMI26-molecule-id-mass-spectra",
+  "updated_utc": "2026-12-03T00:18:00Z",
+  "ozertuu_peaks": {
+    "source": "ozertuu/casmi26-from-peaks-to-structures",
+    "slug": "nukaladevisaiganesh/casmi26-from-peaks-to-structures-v145",
+    "label": "Phase 1 Baseline Reproduction: ozertuu/casmi26-from-peaks-to-structures v145 unchanged",
+    "ref": 59096726,
+    "status": "COMPLETE",
+    "public_score": 0.511
+  },
+  "jiyuhao_v168": {
+    "source": "jiyuhao1213/casmi26-v168-kmax1-npf",
+    "slug": "nukaladevisaiganesh/casmi26-jiyuhao-v168-kmax1-npf-repro",
+    "kernel_version": 1,
+    "label": "Public baseline repro: jiyuhao1213/casmi26-v168-kmax1-npf v1",
+    "ref": 59261577,
+    "status": "COMPLETE",
+    "public_score": 0.511
+  },
+  "koushik_v80": {
+    "source": "koushikrudra/lb-0-511-casmi-v80",
+    "slug": "nukaladevisaiganesh/casmi26-koushik-v80-repro",
+    "kernel_version": 1,
+    "label": "Public baseline repro: koushikrudra/lb-0-511-casmi-v80 v1",
+    "ref": 59261720,
+    "status": "COMPLETE",
+    "public_score": 0.511
+  },
+  "lucifer_ionwraith": {
+    "source": "lucifer19/ionwraith-v11-evidence-guided-molecule-id",
+    "slug": "nukaladevisaiganesh/casmi26-ionwraith-v11-repro",
+    "kernel_version": 1,
+    "label": "Public baseline repro: lucifer19/ionwraith-v11-evidence-guided-molecule-id v23",
+    "ref": 59261883,
+    "status": "COMPLETE",
+    "public_score": 0.51
+  },
+  "kozykappa_0511": {
+    "slug": "nukaladevisaiganesh/casmi26-kozykappa-0511-repro",
+    "status": "push_error",
+    "error": "Invalid folder: deploy_kernel_kozykappa_0511 (source kept in public_baselines/kozykappa_0511)"
+  }
+}

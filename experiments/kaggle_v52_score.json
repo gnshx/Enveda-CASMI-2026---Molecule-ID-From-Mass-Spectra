@@ -1,0 +1,19 @@
+{
+  "competition": "enveda-CASMI26-molecule-id-mass-spectra",
+  "slug": "nukaladevisaiganesh/casmi26-v52-complementary-fusion",
+  "updated_utc": "2026-12-03T00:18:00Z",
+  "v1": {
+    "kernel_version": 1,
+    "ref": 59268394,
+    "label": "V52: Complementary Stage Fusion (c19+c24 lock1) + Class-3-Safe VT0 (fill=[8,14], kmax=1)",
+    "status": "PENDING",
+    "note": "Cell 26 failed closed to Cell 25 (0.511) due to KeyError(pool_only) caught cleanly by lockbox verification; fixed in v2."
+  },
+  "v2": {
+    "kernel_version": 2,
+    "ref": 59275064,
+    "label": "V52 v2 (fixed strat): Complementary Stage Fusion (c19+c24 lock1) + Class-3-Safe VT0 (fill=[8,14], kmax=1)",
+    "status": "PENDING",
+    "commit_log_verified": "[V52] Applied complementary fusion + Class-3-safe VT0: 12/400 rows updated"
+  }
+}
