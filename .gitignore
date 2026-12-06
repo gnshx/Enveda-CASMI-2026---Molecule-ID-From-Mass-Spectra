@@ -65,3 +65,17 @@ experiments/phase3_runs/p0514_class3/*
 !experiments/phase3_runs/lockbox_v54_v53s/
 experiments/phase3_runs/lockbox_v54_v53s/*
 !experiments/phase3_runs/lockbox_v54_v53s/eval.json
+
+# Phase 4 large experiment artifacts & raw logs (keep summary JSONs & challenger code only)
+experiments/phase4_runs/*
+!experiments/phase4_runs/v54_np_cell30.py
+!experiments/phase4_runs/v54_np_lr_model.json
+!experiments/phase4_runs/v54_np_cv/
+experiments/phase4_runs/v54_np_cv/*
+!experiments/phase4_runs/v54_np_cv/summary.json
+!experiments/phase4_runs/v54_np_v53s_cv/
+experiments/phase4_runs/v54_np_v53s_cv/*
+!experiments/phase4_runs/v54_np_v53s_cv/summary.json
+!experiments/phase4_runs/v56_v58_c3dev/
+experiments/phase4_runs/v56_v58_c3dev/*
+!experiments/phase4_runs/v56_v58_c3dev/summary.json

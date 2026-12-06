@@ -99,9 +99,9 @@ def stage_common(base: Path, cohort: str, cohort_root: Path = COHORT_ROOT, train
         stage_real_dir_tree(src, base / name)
 
 
-def apply_class3_blind_overrides(base: Path) -> None:
+def apply_class3_blind_overrides(base: Path, c3db: Path | None = None) -> None:
     """Replace all pool, external library, NP table, and VT0 files with Class-3 target-excluded equivalents."""
-    c3db = ROOT / "data" / "phase3_cohort" / "class3_blind_db"
+    c3db = c3db or (ROOT / "data" / "phase3_cohort" / "class3_blind_db")
     v4g_dst = base / "casmi26-attributed-v4g-reproduction-assets"
     for sub in (
         "casmi26-v2-pool",
@@ -135,11 +135,11 @@ def apply_class3_blind_overrides(base: Path) -> None:
     ensure_symlink(c3db / "pool_popularity.csv", base / "casmi26-pubchem-popularity-prior" / "pool_popularity.csv")
 
 
-def stage_cohort(cohort: str, cohort_root: Path = COHORT_ROOT, train_path: Path | None = None, class3_blind: bool = False) -> None:
+def stage_cohort(cohort: str, cohort_root: Path = COHORT_ROOT, train_path: Path | None = None, class3_blind: bool = False, blind_db: Path | None = None) -> None:
     v42_dir = OUT_ROOT / f"{cohort}_v42"
     stage_common(v42_dir, cohort, cohort_root=cohort_root, train_path=train_path)
     if class3_blind:
-        apply_class3_blind_overrides(v42_dir)
+        apply_class3_blind_overrides(v42_dir, c3db=blind_db)
 
     for suffix, with_icegl in [("pub0511", False), ("0514", True)]:
         d = OUT_ROOT / f"{cohort}_{suffix}"
@@ -152,6 +152,7 @@ def stage_cohort(cohort: str, cohort_root: Path = COHORT_ROOT, train_path: Path 
             "casmi-2026-spectral-library-massbankharmonized": KC / "massbank_harm",
             "casmi26-vt0": KC / "vt0",
             "casmi26-vtlp": KC / "vtlp",
+            "casmi26-vtpid": KC / "vtpid",
         }
         if with_icegl:
             extra_dirs["casmi26-iceberg"] = KC / "iceberg_0514"
@@ -159,7 +160,7 @@ def stage_cohort(cohort: str, cohort_root: Path = COHORT_ROOT, train_path: Path 
         for name, src in extra_dirs.items():
             stage_real_dir_tree(src, d / name)
         if class3_blind:
-            apply_class3_blind_overrides(d)
+            apply_class3_blind_overrides(d, c3db=blind_db)
 
 
 if __name__ == "__main__":
@@ -173,3 +174,9 @@ if __name__ == "__main__":
     if (p3_root / "class3_dev" / "test.parquet").is_file():
         stage_cohort("class3_dev", cohort_root=p3_root, train_path=p3_root / "class3_train_ref.parquet", class3_blind=True)
         print(f"Staged class3_dev_v42, class3_dev_pub0511, and class3_dev_0514 under {OUT_ROOT}")
+    p4_root = ROOT / "data" / "phase4_np_lockbox"
+    if (p4_root / "np_c1" / "test.parquet").is_file():
+        stage_cohort("np_c1", cohort_root=p4_root, train_path=p4_root / "np_c1_train_ref.parquet", class3_blind=False)
+        stage_cohort("np_c2", cohort_root=p4_root, train_path=p3_root / "class3_train_ref.parquet", class3_blind=False)
+        stage_cohort("np_c3", cohort_root=p4_root, train_path=p3_root / "class3_train_ref.parquet", class3_blind=True, blind_db=p4_root / "np_c3_blind_db")
+        print(f"Staged Fresh Pure-NP Lockbox (np_c1, np_c2, np_c3) under {OUT_ROOT}")

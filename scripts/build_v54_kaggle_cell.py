@@ -39,7 +39,7 @@ def _v54_apply():
     ice = _v54_json.load(open(work / "ice_work/ice_out.json")) if (work / "ice_work/ice_out.json").is_file() else {}
     gl = _v54_json.load(open(work / "gl_work/gl_out.json")) if (work / "gl_work/gl_out.json").is_file() else {}
     if not ice and not gl:
-        return {"status": "no forward MS/MS scores; keeping 0.514 unchanged"}
+        return {"status": "no forward MS/MS scores; keeping pre-V54 submission unchanged"}
 
     if str(work) not in _v54_sys.path:
         _v54_sys.path.insert(0, str(work))
@@ -118,10 +118,16 @@ def _v54_apply():
     lr_w = _v54_np.asarray(_V54_LR["coef"], dtype=_v54_np.float64)
 
     frag_cache = {}
-    new_preds, reranked, r1_swaps = [], 0, 0
+    new_preds, reranked, r1_swaps, base_mismatch = [], 0, 0, 0
     for mid in sub_orig.molecule_id.astype(str):
-        cands = list(base_map.get(mid, orig_map.get(mid, []))[:25])
         orig_cands = list(orig_map.get(mid, [])[:25])
+        pre_cands = base_map.get(mid)
+        if pre_cands is not None and sorted(pre_cands[:25]) == sorted(orig_cands):
+            cands = list(pre_cands[:25])
+        else:
+            if pre_cands is not None:
+                base_mismatch += 1
+            cands = list(orig_cands)
         if len(cands) < 2:
             new_preds.append(";".join(orig_cands))
             continue
@@ -212,6 +218,8 @@ def _v54_apply():
                 order[slot] = src_i
 
         reordered = [cands[i] for i in order]
+        if sorted(reordered) != sorted(orig_cands):
+            reordered = list(orig_cands)
         if reordered != orig_cands:
             reranked += 1
             if reordered and orig_cands and reordered[0] != orig_cands[0]:
@@ -228,7 +236,7 @@ def _v54_apply():
     assert _v54_pd.read_csv(tmp, dtype=str, keep_default_na=False).equals(new_df)
     _v54_sh.copyfile(sub_p, work / "submission_pre_v54.csv")
     _v54_os.replace(tmp, sub_p)
-    return dict(status="written", reranked=reranked, r1_swaps=r1_swaps, seconds=round(_v54_time.time() - _V54_T0, 1))
+    return dict(status="written", reranked=reranked, r1_swaps=r1_swaps, base_mismatch=base_mismatch, seconds=round(_v54_time.time() - _V54_T0, 1))
 
 try:
     if globals().get("PIPELINE_DONE", True):
@@ -236,7 +244,7 @@ try:
     else:
         _V54_STATUS = dict(status="fast commit: skipped")
 except Exception as _e:
-    _V54_STATUS = dict(status=f"fallback keeping 0.514: {type(_e).__name__}: {str(_e)[:180]}")
+    _V54_STATUS = dict(status=f"fallback keeping pre-V54 submission: {type(_e).__name__}: {str(_e)[:180]}")
 print(f"[v54] {_v54_json.dumps(_V54_STATUS)}", flush=True)
 '''
 

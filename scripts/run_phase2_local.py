@@ -137,6 +137,10 @@ def patch_frozen_cell(
             1,
         )
     if use_cpu:
+        src = src.replace(
+            "gpu = subprocess.check_output(\n        ['nvidia-smi', '--query-gpu=name', '--format=csv,noheader'], text=True).strip()",
+            "gpu = 'cpu'",
+        )
         src = src.replace("device='cuda'", "device='cpu'")
         src = src.replace(
             "N1_WORK, N1_SITE, N1_DEVICE, N1_DRIVER_EXTRA = '/kaggle/working/n1_work', '/kaggle/working/ice_site', 'cuda', []",
@@ -524,7 +528,7 @@ def main() -> None:
             src_pc = ROOT / src_pc
         shutil.copy2(src_pc, workdir / "pc_lists.json")
 
-    cdir = args.cache_dir or (str(Path(args.reuse_eng).resolve().parent) if args.reuse_eng else str(workdir / "_score_cache"))
+    cdir = str((ROOT / args.cache_dir).resolve()) if (args.cache_dir and not Path(args.cache_dir).is_absolute()) else (str(Path(args.cache_dir).resolve()) if args.cache_dir else (str(Path(args.reuse_eng).resolve().parent) if args.reuse_eng else str((workdir / "_score_cache").resolve())))
     patched = workdir / "patched_run.ipynb"
     if args.repatch or not patched.exists() or args.start_cell == 0:
         patched = patch_notebook(
