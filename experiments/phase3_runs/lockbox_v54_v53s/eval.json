@@ -1,0 +1,3098 @@
+{
+  "cohort": "lockbox",
+  "workdir": "/home/gojo/casmi26/experiments/phase3_runs/lockbox_v54_v53s",
+  "stages": [
+    {
+      "n": 382,
+      "mrr25": 0.705254,
+      "r1": 0.578534,
+      "r5": 0.882199,
+      "r25": 0.934555,
+      "same_fm_miss_of_top25_hits": 128,
+      "total_top25_miss_of_hits": 136,
+      "strata": {
+        "enveda180_timstof": {
+          "n": 200,
+          "mrr25": 0.75178,
+          "r1": 0.58,
+          "r5": 0.985,
+          "r25": 1.0
+        },
+        "np_public_libs": {
+          "n": 182,
+          "mrr25": 0.654127,
+          "r1": 0.576923,
+          "r5": 0.769231,
+          "r25": 0.862637
+        }
+      },
+      "stage": "after_cell_10"
+    },
+    {
+      "n": 382,
+      "mrr25": 0.712842,
+      "r1": 0.575916,
+      "r5": 0.905759,
+      "r25": 0.934555,
+      "same_fm_miss_of_top25_hits": 129,
+      "total_top25_miss_of_hits": 137,
+      "strata": {
+        "enveda180_timstof": {
+          "n": 200,
+          "mrr25": 0.764936,
+          "r1": 0.585,
+          "r5": 0.99,
+          "r25": 1.0
+        },
+        "np_public_libs": {
+          "n": 182,
+          "mrr25": 0.655597,
+          "r1": 0.565934,
+          "r5": 0.813187,
+          "r25": 0.862637
+        }
+      },
+      "stage": "after_cell_11"
+    },
+    {
+      "n": 382,
+      "mrr25": 0.703088,
+      "r1": 0.575916,
+      "r5": 0.903141,
+      "r25": 0.934555,
+      "same_fm_miss_of_top25_hits": 129,
+      "total_top25_miss_of_hits": 137,
+      "strata": {
+        "enveda180_timstof": {
+          "n": 200,
+          "mrr25": 0.742491,
+          "r1": 0.585,
+          "r5": 0.98,
+          "r25": 1.0
+        },
+        "np_public_libs": {
+          "n": 182,
+          "mrr25": 0.659788,
+          "r1": 0.565934,
+          "r5": 0.818681,
+          "r25": 0.862637
+        }
+      },
+      "stage": "after_cell_15"
+    },
+    {
+      "n": 382,
+      "mrr25": 0.70047,
+      "r1": 0.570681,
+      "r5": 0.903141,
+      "r25": 0.934555,
+      "same_fm_miss_of_top25_hits": 130,
+      "total_top25_miss_of_hits": 139,
+      "strata": {
+        "enveda180_timstof": {
+          "n": 200,
+          "mrr25": 0.744991,
+          "r1": 0.59,
+          "r5": 0.98,
+          "r25": 1.0
+        },
+        "np_public_libs": {
+          "n": 182,
+          "mrr25": 0.651546,
+          "r1": 0.549451,
+          "r5": 0.818681,
+          "r25": 0.862637
+        }
+      },
+      "stage": "after_cell_16"
+    },
+    {
+      "n": 382,
+      "mrr25": 0.711448,
+      "r1": 0.570681,
+      "r5": 0.903141,
+      "r25": 0.934555,
+      "same_fm_miss_of_top25_hits": 130,
+      "total_top25_miss_of_hits": 139,
+      "strata": {
+        "enveda180_timstof": {
+          "n": 200,
+          "mrr25": 0.764858,
+          "r1": 0.59,
+          "r5": 0.99,
+          "r25": 1.0
+        },
+        "np_public_libs": {
+          "n": 182,
+          "mrr25": 0.652755,
+          "r1": 0.549451,
+          "r5": 0.807692,
+          "r25": 0.862637
+        }
+      },
+      "stage": "after_cell_17"
+    },
+    {
+      "n": 382,
+      "mrr25": 0.708176,
+      "r1": 0.562827,
+      "r5": 0.903141,
+      "r25": 0.934555,
+      "same_fm_miss_of_top25_hits": 133,
+      "total_top25_miss_of_hits": 142,
+      "strata": {
+        "enveda180_timstof": {
+          "n": 200,
+          "mrr25": 0.764858,
+          "r1": 0.59,
+          "r5": 0.99,
+          "r25": 1.0
+        },
+        "np_public_libs": {
+          "n": 182,
+          "mrr25": 0.645887,
+          "r1": 0.532967,
+          "r5": 0.807692,
+          "r25": 0.862637
+        }
+      },
+      "stage": "after_cell_18"
+    },
+    {
+      "n": 382,
+      "mrr25": 0.707441,
+      "r1": 0.562827,
+      "r5": 0.897906,
+      "r25": 0.934555,
+      "same_fm_miss_of_top25_hits": 133,
+      "total_top25_miss_of_hits": 142,
+      "strata": {
+        "enveda180_timstof": {
+          "n": 200,
+          "mrr25": 0.763479,
+          "r1": 0.59,
+          "r5": 0.98,
+          "r25": 1.0
+        },
+        "np_public_libs": {
+          "n": 182,
+          "mrr25": 0.645861,
+          "r1": 0.532967,
+          "r5": 0.807692,
+          "r25": 0.862637
+        }
+      },
+      "stage": "after_cell_20"
+    },
+    {
+      "n": 382,
+      "mrr25": 0.709086,
+      "r1": 0.562827,
+      "r5": 0.908377,
+      "r25": 0.934555,
+      "same_fm_miss_of_top25_hits": 133,
+      "total_top25_miss_of_hits": 142,
+      "strata": {
+        "enveda180_timstof": {
+          "n": 200,
+          "mrr25": 0.764366,
+          "r1": 0.59,
+          "r5": 0.985,
+          "r25": 1.0
+        },
+        "np_public_libs": {
+          "n": 182,
+          "mrr25": 0.648339,
+          "r1": 0.532967,
+          "r5": 0.824176,
+          "r25": 0.862637
+        }
+      },
+      "stage": "after_cell_21"
+    },
+    {
+      "n": 382,
+      "mrr25": 0.70632,
+      "r1": 0.562827,
+      "r5": 0.900524,
+      "r25": 0.934555,
+      "same_fm_miss_of_top25_hits": 133,
+      "total_top25_miss_of_hits": 142,
+      "strata": {
+        "enveda180_timstof": {
+          "n": 200,
+          "mrr25": 0.76497,
+          "r1": 0.59,
+          "r5": 0.985,
+          "r25": 1.0
+        },
+        "np_public_libs": {
+          "n": 182,
+          "mrr25": 0.64187,
+          "r1": 0.532967,
+          "r5": 0.807692,
+          "r25": 0.862637
+        }
+      },
+      "stage": "after_cell_22"
+    },
+    {
+      "n": 382,
+      "mrr25": 0.670045,
+      "r1": 0.520942,
+      "r5": 0.890052,
+      "r25": 0.934555,
+      "same_fm_miss_of_top25_hits": 132,
+      "total_top25_miss_of_hits": 158,
+      "strata": {
+        "enveda180_timstof": {
+          "n": 200,
+          "mrr25": 0.694851,
+          "r1": 0.51,
+          "r5": 0.965,
+          "r25": 1.0
+        },
+        "np_public_libs": {
+          "n": 182,
+          "mrr25": 0.642785,
+          "r1": 0.532967,
+          "r5": 0.807692,
+          "r25": 0.862637
+        }
+      },
+      "stage": "after_cell_24"
+    },
+    {
+      "n": 382,
+      "mrr25": 0.670303,
+      "r1": 0.520942,
+      "r5": 0.89267,
+      "r25": 0.934555,
+      "same_fm_miss_of_top25_hits": 132,
+      "total_top25_miss_of_hits": 158,
+      "strata": {
+        "enveda180_timstof": {
+          "n": 200,
+          "mrr25": 0.695434,
+          "r1": 0.51,
+          "r5": 0.97,
+          "r25": 1.0
+        },
+        "np_public_libs": {
+          "n": 182,
+          "mrr25": 0.642687,
+          "r1": 0.532967,
+          "r5": 0.807692,
+          "r25": 0.862637
+        }
+      },
+      "stage": "after_cell_25"
+    },
+    {
+      "n": 382,
+      "mrr25": 0.731714,
+      "r1": 0.615183,
+      "r5": 0.900524,
+      "r25": 0.934555,
+      "same_fm_miss_of_top25_hits": 91,
+      "total_top25_miss_of_hits": 122,
+      "strata": {
+        "enveda180_timstof": {
+          "n": 200,
+          "mrr25": 0.812714,
+          "r1": 0.69,
+          "r5": 0.985,
+          "r25": 1.0
+        },
+        "np_public_libs": {
+          "n": 182,
+          "mrr25": 0.642703,
+          "r1": 0.532967,
+          "r5": 0.807692,
+          "r25": 0.862637
+        }
+      },
+      "stage": "after_cell_26"
+    },
+    {
+      "n": 382,
+      "mrr25": 0.716473,
+      "r1": 0.60733,
+      "r5": 0.890052,
+      "r25": 0.934555,
+      "same_fm_miss_of_top25_hits": 113,
+      "total_top25_miss_of_hits": 125,
+      "strata": {
+        "enveda180_timstof": {
+          "n": 200,
+          "mrr25": 0.792741,
+          "r1": 0.69,
+          "r5": 0.975,
+          "r25": 1.0
+        },
+        "np_public_libs": {
+          "n": 182,
+          "mrr25": 0.632662,
+          "r1": 0.516484,
+          "r5": 0.796703,
+          "r25": 0.862637
+        }
+      },
+      "stage": "after_cell_27"
+    },
+    {
+      "n": 382,
+      "mrr25": 0.725721,
+      "r1": 0.623037,
+      "r5": 0.866492,
+      "r25": 0.934555,
+      "same_fm_miss_of_top25_hits": 107,
+      "total_top25_miss_of_hits": 119,
+      "strata": {
+        "enveda180_timstof": {
+          "n": 200,
+          "mrr25": 0.814988,
+          "r1": 0.715,
+          "r5": 0.97,
+          "r25": 1.0
+        },
+        "np_public_libs": {
+          "n": 182,
+          "mrr25": 0.627626,
+          "r1": 0.521978,
+          "r5": 0.752747,
+          "r25": 0.862637
+        }
+      },
+      "stage": "after_cell_29"
+    },
+    {
+      "n": 382,
+      "mrr25": 0.74572,
+      "r1": 0.651832,
+      "r5": 0.86911,
+      "r25": 0.934555,
+      "same_fm_miss_of_top25_hits": 96,
+      "total_top25_miss_of_hits": 108,
+      "strata": {
+        "enveda180_timstof": {
+          "n": 200,
+          "mrr25": 0.852107,
+          "r1": 0.775,
+          "r5": 0.955,
+          "r25": 1.0
+        },
+        "np_public_libs": {
+          "n": 182,
+          "mrr25": 0.628813,
+          "r1": 0.516484,
+          "r5": 0.774725,
+          "r25": 0.862637
+        }
+      },
+      "stage": "after_cell_30"
+    },
+    {
+      "n": 382,
+      "mrr25": 0.74572,
+      "r1": 0.651832,
+      "r5": 0.86911,
+      "r25": 0.934555,
+      "same_fm_miss_of_top25_hits": 96,
+      "total_top25_miss_of_hits": 108,
+      "strata": {
+        "enveda180_timstof": {
+          "n": 200,
+          "mrr25": 0.852107,
+          "r1": 0.775,
+          "r5": 0.955,
+          "r25": 1.0
+        },
+        "np_public_libs": {
+          "n": 182,
+          "mrr25": 0.628813,
+          "r1": 0.516484,
+          "r5": 0.774725,
+          "r25": 0.862637
+        }
+      },
+      "stage": "final_submission"
+    }
+  ],
+  "final_per_mol": {
+    "P2_CQOVPNPJLQNMDC": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_UTCJVDFLMODHQX": {
+      "rr": 0.16666666666666666,
+      "rank": 6,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_RSZDAYHEZSRVHS": {
+      "rr": 0.3333333333333333,
+      "rank": 3,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_YCFQXQCEEPCZMO": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_LATYEZNGPQKAIK": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_ICEDBMJSTNTMIT": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_YELPHMDBAUJJNL": {
+      "rr": 0.25,
+      "rank": 4,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_MFIHSKBTNZNJIK": {
+      "rr": 0.2,
+      "rank": 5,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_DXGLGDHPHMLXJC": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_PSOUXXNNRFNUAY": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_SKOLRLSBMUGVOY": {
+      "rr": 0.25,
+      "rank": 4,
+      "stratum": "np_public_libs",
+      "top1_same_fm": false,
+      "any_same_fm": true
+    },
+    "P2_FRMCCTDTYSRUBE": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_RCOCBDNPQGVEDL": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_PQOVWWZVVIGRPP": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_AHLBNYSZXLDEJQ": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_KVWCTIRRCLMBIJ": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_CLKIYIWKKBDFBS": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_NEMWYOKGHGSVSC": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_LQZYJVWXEFXUJG": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_MACFXELYCBWKGT": {
+      "rr": 0.3333333333333333,
+      "rank": 3,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_DBPWCIPDCMVUFT": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_QIOMMMCQFIBVKA": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_VLEUZFDZJKSGMX": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_ODJLBQGVINUMMR": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_BXFOFFBJRFZBQZ": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_DTTPWCNKTMQMTE": {
+      "rr": 0.14285714285714285,
+      "rank": 7,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_JSNRRGGBADWTMC": {
+      "rr": 0.2,
+      "rank": 5,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_RGHMISIYKIHAJW": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_QELSKZZBTMNZEB": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_QJYNZEYHSMRWBK": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_ULSIYEODSMZIPX": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_SVGOJJZXRJJDLY": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_CDICDSOGTRCHMG": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_QVXHDRIBXYOKQA": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_CCLQKVKJOGVQLU": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "np_public_libs",
+      "top1_same_fm": false,
+      "any_same_fm": false
+    },
+    "P2_HDDNZVWBRRAOGK": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_IAYQFYAFBVYKJZ": {
+      "rr": 0.0625,
+      "rank": 16,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_VLLBCTKFTIILHS": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_VPGIGLKLCFOWDN": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_ADPBTBPPIIKLEH": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_JJOLHRYZQSDLSA": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_CDAWCLOXVUBKRW": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_JDUYIZFMBRCCHQ": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_SIOXYUXOHTZOOM": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_AWCUZBLYCWUTRL": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_PQHNJDATPYXLIX": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "np_public_libs",
+      "top1_same_fm": false,
+      "any_same_fm": false
+    },
+    "P2_PEEGIHKIWQFTKW": {
+      "rr": 0.041666666666666664,
+      "rank": 24,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_BHPGRVQWTLDDQX": {
+      "rr": 0.2,
+      "rank": 5,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_PJIXCASIWJDBOT": {
+      "rr": 0.07692307692307693,
+      "rank": 13,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_QQXLDOJGLXJCSE": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_GSSPKCPIRDPBQE": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "np_public_libs",
+      "top1_same_fm": false,
+      "any_same_fm": false
+    },
+    "P2_RVGGCRQPGKFZDS": {
+      "rr": 0.14285714285714285,
+      "rank": 7,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_FAMPSKZZVDUYOS": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_KJTDZAHLWHEULN": {
+      "rr": 0.08333333333333333,
+      "rank": 12,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_AJPIUNPJBFBUKK": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_AFVFQIVMOAPDHO": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "np_public_libs",
+      "top1_same_fm": false,
+      "any_same_fm": false
+    },
+    "P2_BBUQNXDJRVCZTI": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_WKPWGQKGSOKKOO": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_TURXCFUGBPBPRS": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_KKMPSGJPCCJYRV": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "np_public_libs",
+      "top1_same_fm": false,
+      "any_same_fm": false
+    },
+    "P2_MXTLAHSTUOXGQF": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "np_public_libs",
+      "top1_same_fm": false,
+      "any_same_fm": false
+    },
+    "P2_DLIHVWUIBHDBPH": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_LVASCWIMLIKXLA": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_DANUORFCFTYTSZ": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_VGTFZDMSOFAHED": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_BTLXPCBPYBNQNR": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_ZSVLMDBFFSSVAK": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_VFMQMACUYWGDOJ": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_APKFDSVGJQXUKY": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_AKIRMBMADXTLAC": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_VRUITRJTRVWMKN": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_ATDWCWKOJNGCHW": {
+      "rr": 0.05555555555555555,
+      "rank": 18,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_GSOJAKKBDGPDIS": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_ASZIGQFYGXSPCO": {
+      "rr": 0.1,
+      "rank": 10,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_CUOKHACJLGPRHD": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_DGAZLNHJYDOWLG": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_LLENXGNWVNSBQG": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_PMGMZCFZCYRJAG": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_HOLYOOXYJNTQAV": {
+      "rr": 0.3333333333333333,
+      "rank": 3,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_BRELKNNWUMEGDN": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_GOWXUGYRPHOTEQ": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_RDPUKVRQKWBSPK": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_XDSHNNRBLSBDAP": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_FIDUIAPDSKSUGO": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_HXDZMNFJQNZXKW": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_GUURBSNVCXUNKB": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_NYCXYIWXBJWWIL": {
+      "rr": 0.3333333333333333,
+      "rank": 3,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_XLUAWXQORJEMBD": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_VVLXCWVSSLFQDS": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_BIZAJDCIOZNYLQ": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_NDPYMEUORCDDDL": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_MOFOKBGNNZPMIF": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_OOXFLIUVCWLPKE": {
+      "rr": 0.16666666666666666,
+      "rank": 6,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_IGDFDIZIHMFYGR": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_PCYQRXYBKKZUSR": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_WKDMJJFSCAZJHE": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_GSXGAZVWBLDJCJ": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_VOOFPOMXNLNEOF": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_MFSHNFBQNVGXJX": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_MQDRUGPJOPOTJB": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_IINDQALFBNRRJE": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_JAXWQXGHHUWAKY": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_UVZZDDLIOJPDKX": {
+      "rr": 0.25,
+      "rank": 4,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_ASJSAQIRZKANQN": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_OXFPYCSNYOFUCH": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "np_public_libs",
+      "top1_same_fm": false,
+      "any_same_fm": false
+    },
+    "P2_BYNYZQQDQIQLSO": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_IMXKHFILKMPFGB": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_LKRKDJSHACERQF": {
+      "rr": 0.25,
+      "rank": 4,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_XSSGQRFNGHRFBC": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_YUHRVKGYFHPWRI": {
+      "rr": 0.2,
+      "rank": 5,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_ITQTTZVARXURQS": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_KQTXUHHOWJUFOZ": {
+      "rr": 0.2,
+      "rank": 5,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_YOWISNGQSRPIPP": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_BQFIZOHBSDOURY": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "np_public_libs",
+      "top1_same_fm": false,
+      "any_same_fm": false
+    },
+    "P2_JMJWBINWUCHDRO": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_PDQICKRFOKDJCH": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_UBMDAKWARMURDL": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_ABBPFXQJIWUCKF": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "np_public_libs",
+      "top1_same_fm": false,
+      "any_same_fm": false
+    },
+    "P2_MJNAZPNWAXZOTC": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_PHSPJQZRQAJPPF": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_OEZFTGUQNATVAL": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_OXQGTIUCKGYOAA": {
+      "rr": 0.25,
+      "rank": 4,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_YFPVRCYDDXYINM": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_MIRSLSRVCIOISZ": {
+      "rr": 0.043478260869565216,
+      "rank": 23,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_RHABJANPSGWEFC": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_ZROLHBHDLIHEMS": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_ZUROCNHARMFRKA": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_AFOLBAYDTRBYBA": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_JKHRCGUTYDNCLE": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "np_public_libs",
+      "top1_same_fm": false,
+      "any_same_fm": false
+    },
+    "P2_QAAYWVNRGVTWRB": {
+      "rr": 0.3333333333333333,
+      "rank": 3,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_UIUJIQZEACWQSV": {
+      "rr": 0.3333333333333333,
+      "rank": 3,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_YAXAQXBFDAJGGS": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_AYKYOOPFBCOXSL": {
+      "rr": 0.25,
+      "rank": 4,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_NAHPGFGVWWKSFU": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_CEBSROOTTDEPKN": {
+      "rr": 0.1,
+      "rank": 10,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_DLCCVZVFJMUSBC": {
+      "rr": 0.3333333333333333,
+      "rank": 3,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_IGHVYQBBZBLNDW": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "np_public_libs",
+      "top1_same_fm": false,
+      "any_same_fm": false
+    },
+    "P2_KQOXLKOJHVFTRN": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_NMVDXQMYKKNYFO": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_FVXCQULKSPVRPK": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_ROFVEXUMMXZLPA": {
+      "rr": 0.3333333333333333,
+      "rank": 3,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_DMTIGERKTROHBA": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "np_public_libs",
+      "top1_same_fm": false,
+      "any_same_fm": false
+    },
+    "P2_CXTUBZINZAZKRJ": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_OYDHIJZSLWXELA": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "np_public_libs",
+      "top1_same_fm": false,
+      "any_same_fm": false
+    },
+    "P2_WGCNASOHLSPBMP": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "np_public_libs",
+      "top1_same_fm": false,
+      "any_same_fm": false
+    },
+    "P2_WPAMZTWLKIDIOP": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_ZMSUXAYRLPGMIN": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_IWJMTSJQXMXNAR": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_DPNOLYSPSWWYGO": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_GAIYJSQKRRARSH": {
+      "rr": 0.3333333333333333,
+      "rank": 3,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_GMYBARKHHWBGAC": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "np_public_libs",
+      "top1_same_fm": false,
+      "any_same_fm": false
+    },
+    "P2_JGRJFJIJVQCUMW": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "np_public_libs",
+      "top1_same_fm": false,
+      "any_same_fm": false
+    },
+    "P2_KZXDKUWSAVUSKI": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_NBAOGGCOLYTLDU": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_YYWZKGZIIKPPJZ": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_DLQPRUDQTOCNPH": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_YXJMPPIPGTWBHE": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "np_public_libs",
+      "top1_same_fm": false,
+      "any_same_fm": false
+    },
+    "P2_DQYKYCWHNJXTQA": {
+      "rr": 0.07142857142857142,
+      "rank": 14,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_PHDYQKJVCGRFFH": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_ZLMAVMBYWKVCLV": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "np_public_libs",
+      "top1_same_fm": false,
+      "any_same_fm": false
+    },
+    "P2_CNPDLOWQKDIMOD": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "np_public_libs",
+      "top1_same_fm": false,
+      "any_same_fm": true
+    },
+    "P2_FEJDNSHHJMWCDN": {
+      "rr": 0.05555555555555555,
+      "rank": 18,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_HTAGIZQYGRLQQX": {
+      "rr": 0.043478260869565216,
+      "rank": 23,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_IUTFNOOGPQDULV": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_JMHHZLGZPSVVMC": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_JMNXQKCZLWIUSQ": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_LHCJLSKIWIBRCP": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "np_public_libs",
+      "top1_same_fm": false,
+      "any_same_fm": false
+    },
+    "P2_LQMFUZJZXHFRKV": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_LUHSXKWLOOLDHE": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "np_public_libs",
+      "top1_same_fm": false,
+      "any_same_fm": true
+    },
+    "P2_MDTMTGFDFPRTQI": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_QLKIEYHPCSAOJT": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_SWUUZROJPBYPLJ": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "np_public_libs",
+      "top1_same_fm": false,
+      "any_same_fm": false
+    },
+    "P2_TVXMVPIXPQJTJQ": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_VEZDPJCGIWZHLV": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_WPVMLODCRMLWMB": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "np_public_libs",
+      "top1_same_fm": false,
+      "any_same_fm": true
+    },
+    "P2_XJBJWMXUWGIXLB": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_IGHVUFYLAJSILE": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_OKZYCXHTTZZYSK": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_ISHOMJGAOPXCEF": {
+      "rr": 0.09090909090909091,
+      "rank": 11,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_OSDXJRGNMMQGPL": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_SHUNDKCHHXBLQQ": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_SVIIUNHBJSJMNU": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_MDTFIGZDSNHYFN": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_ZLWPLUJYEOHHTE": {
+      "rr": 0.14285714285714285,
+      "rank": 7,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_HKFBPBNBDOMLHG": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_AMNCFPZGWRTWFY": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_XVWYWMBCCIWDHA": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_VSMMLHGOZXMHJQ": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_PZBBIMUXKGFUOP": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_FFRQABPVHABUSM": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_FQDKFCIFXNBZMR": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_ZFNYBTRDAQUARQ": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_MNPSEASGFSIBPS": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_YLMWDYCSUIWOQM": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_SIQWXEVQZLAFFU": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_JMCRQQOPMZOXMI": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_VOOQIXQMURNCIR": {
+      "rr": 0.3333333333333333,
+      "rank": 3,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_FLGRMYKLUWFPOI": {
+      "rr": 0.2,
+      "rank": 5,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": false,
+      "any_same_fm": true
+    },
+    "P2_LDAVRQIDBDKQSH": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_WCDDWOAUQXNTOG": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_UUMRWEXFXWZCJQ": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_DUNIOLUKDJIMLT": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_XKHHDJNHDGESQZ": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_KPNKSEBVTTVTSB": {
+      "rr": 0.3333333333333333,
+      "rank": 3,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": false,
+      "any_same_fm": true
+    },
+    "P2_XQYZTNOHYPNLFM": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_TZRVKZOHVGNMHW": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_ZDKJJKKYRSOTJV": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_AZJPYHIJVHPYDG": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_GHEDZJBZWOYGKQ": {
+      "rr": 0.3333333333333333,
+      "rank": 3,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": false,
+      "any_same_fm": true
+    },
+    "P2_DNAIOSSCMGLKRO": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_XANOTTUVWKDALS": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_MWPTWUNBGZNZJJ": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_JLEUGHPGTBLKRN": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_KYTRENCSRXJPEW": {
+      "rr": 0.2,
+      "rank": 5,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": false,
+      "any_same_fm": true
+    },
+    "P2_IOCOSWXNVKSHOO": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_SSLKMHPDURUHIL": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_XNZRZXQPONOLSA": {
+      "rr": 0.16666666666666666,
+      "rank": 6,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_SINZEOZOXLIIEW": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_VBSDBULYPCTVEK": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_UEUBSOGRIOKUHE": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_BIRSDYGQJKEUDH": {
+      "rr": 0.14285714285714285,
+      "rank": 7,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_TWGNPAJYYJBKSB": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_DFNLLTMWZWEBNB": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_KADGJBBNGSCGOT": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_UNSCGOSXZPPKEW": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": false,
+      "any_same_fm": true
+    },
+    "P2_JCTVVAAPZWMFLJ": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_KUOJJXUCUACHHV": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_OSDKFNCUHXTOCZ": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_VMIYTZKHDAPGHQ": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_DLNBHBKQYHVIRX": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_URECMIYBXLCPIL": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_VKXBRWUQXHHWQG": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_LLKBFNMQTMNJOY": {
+      "rr": 0.3333333333333333,
+      "rank": 3,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_XVHYPWFCUPNZGP": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_IIOQDGBBRHTLTE": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_AXTLUNFRAHCPAT": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_PUJBAYGBYHKIBB": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_WPBQLJNBFNUXKY": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_UQURXJJCDLUDMG": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_MYCODNNNUNONCP": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_XYXIZFJTTNRKEY": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_GBSBGDJLDFUYBI": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_VTEOVORVVKTROF": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_MQXVWZMSNBDWGW": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_JHENNWXNVNWRGC": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_LCRCNPZDHGIHJR": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_UUQJHYXJDZCOLY": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_SBIVMCXSRHUBAO": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_RBJYOPLZTXEOMT": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_FSBRSSXTQZPVKN": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_ZETOYCVTOALHIO": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_ZQWNBHHKYSSIEF": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_PHUUWFPLRXBNTJ": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_NDXFLJOWCMHHSP": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_BATPWYUXKKDFRA": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_XTVLHMBODOHNER": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_MWKZTZCGQPBINR": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_PISRAAGFGPLTGR": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_XNHCYEMFHXSDJG": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_YZMMZFWQGOGZIQ": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_WPMVOPIEQAOAKE": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_BDBZQKOQUYPRJN": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_BJZZTZJSTWDUJK": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_ZHYGZRVVDXRXCU": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_FGDRENNNHBKJNZ": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_WDCWCAUUHDDMTD": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_LSENQOYPRGANLC": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_BUOKRSCYCAWJCV": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_HXWZAIPKTCVPGE": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_BWFZGWCQGWPOIS": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_WKRFOSLIVVVNSB": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_YBEUBXWQSIJNMT": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_MXZJLYMSPWCJHM": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_FFRRMBODCVJHOM": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_SSQVGYMCTKSTKP": {
+      "rr": 0.2,
+      "rank": 5,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_XXSRDOYGZHZNOL": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_CAXLEUOBLTXRFX": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_LDGJVFLXMOOVJP": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_CYCPSBQBPHSOQR": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_JVKJYMKGMVWQCJ": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_OTBHQRMGXCNMRW": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_SNUPFPKNZQKKMU": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_DRNSUXMHUSJSPB": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_OMNGBFCGFUHRBA": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_INLJBAOXVUABPQ": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_NKXPWWJCOBZOTE": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_WHOMVPYJRFEPNB": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_DIICLMITPZHCAO": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_GKEZLPSJXGIKTC": {
+      "rr": 0.3333333333333333,
+      "rank": 3,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_DDXGRFQJWPGTBA": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_CRCSKKJAZDICGZ": {
+      "rr": 0.1111111111111111,
+      "rank": 9,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_OVWKDQXRPCDSGI": {
+      "rr": 0.3333333333333333,
+      "rank": 3,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": false,
+      "any_same_fm": true
+    },
+    "P2_BJINNSNWHPXJPS": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_HQKRQYLNAURVJO": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_SDDUQSSQDGTAFR": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_AXCJOLNVXJTOSJ": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_VMCXWORRELNHJZ": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_HEFXMEAOYJWXTQ": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_ALXNXLZOINJCQN": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_DEFKHLFBNFSTMY": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_PIXDQORXSAYMIA": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_HRNMPFXTEAPLJY": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_LGEQIVYHBPGEHY": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_VCVZUBBWIPOPTC": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_UGGVSHQFMLQTML": {
+      "rr": 0.16666666666666666,
+      "rank": 6,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_ZRKHMWKSCJDUMH": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_XQVHPCDJUJDVHP": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_LSHSRVCOMNSCMY": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_DBRXTRKYLZXOLS": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_AIRNXIUDKADJHO": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_WREULTBFOBMLAB": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_QLNTZGUVQFQJGT": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_CZMLCQAJIFQGKI": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_QZUFEKUVCJBPNX": {
+      "rr": 0.3333333333333333,
+      "rank": 3,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_WDZPEQZRMTXZGO": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_GSVGRSKLBCTCRM": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_IEOBNLXUWJADSQ": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_CQMFXNOZWYQHJJ": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_IIIADYSGQKWITE": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_NKUKWLPEIXHLHG": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_GRYPOWRGNBRVGT": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_JZLLJGYCJWBGCW": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_ISOFVEQYAADLGF": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_BNOCJKNIJNPNHH": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_DSESQRLFJSIIDV": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_UGVJWQMTFALFDP": {
+      "rr": 0.14285714285714285,
+      "rank": 7,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_BVCPGWBGOIPGPY": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_WKHHSSQOIMXWDH": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_ZJRXITKVQXHKIB": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_FJSUKGQZGBVMIU": {
+      "rr": 0.25,
+      "rank": 4,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_OFPJKWNONBICMP": {
+      "rr": 0.3333333333333333,
+      "rank": 3,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_QHHVWHJEPUUUQY": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_UMGHVTZZWZCALE": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_SAXSKGOUDSHVKA": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_QNLCTLNSBUZEAP": {
+      "rr": 0.25,
+      "rank": 4,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_ADJNHXKNQVINOJ": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_OQWWGNKSDKIOGF": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_VKMGCPBETUTSSC": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_DYDZIBXKXQGXCN": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_UJDUBLGBKPXNEZ": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_VLOZEEHYTSLLEL": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_MNQDBWFZLTWHFZ": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_RMSLZNCKEPTJDE": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_PJBGQWMSRMEPSH": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_NRKNTSXXQJNDIF": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_UNHFECFUQDASTH": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_OMAJXEQRFREPKI": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": false,
+      "any_same_fm": true
+    },
+    "P2_HGZNAPRDMBCSQP": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_LAZQDMNHTDNFIJ": {
+      "rr": 0.3333333333333333,
+      "rank": 3,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_PLPHWBUBWQINLU": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_MTKHULVYTLKXDV": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_MMWONRMNCWYPAO": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_YLNXAPGOEVLDIM": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_QSEAUXSIGIKGCR": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_KOVQENSZTTUFKY": {
+      "rr": 0.04,
+      "rank": 25,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_LEDYJHJULJLJMR": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_DARGJHNERVQFBQ": {
+      "rr": 0.16666666666666666,
+      "rank": 6,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_TUMSFTDVGZUURF": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_VUPLLYAZCLIMED": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_QNBIDHDPZMEXJF": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_FYLATFMXIWTARL": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_KTSVBIKNAFDPJD": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_KMIMJIMCDHYUFV": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_KTAMLCSFWLSZGN": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_DFSMBYAYMZLUHI": {
+      "rr": 0.125,
+      "rank": 8,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_DWKZEWAQNJFPAK": {
+      "rr": 0.3333333333333333,
+      "rank": 3,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_JBCZTZVHEYDMCC": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_IENJOAHWYWDPAK": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_ANSJXWBNMMTOID": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_JJYVAZUSICKYTK": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_VLGKPJMJVDLXIO": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_FJKXTUHXKXDJOL": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_GOJKPVCIRRCKJO": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_QYFIDQZMGWUDGD": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_YESMQGPCBJDKJP": {
+      "rr": 0.3333333333333333,
+      "rank": 3,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_YSSLSRDYRDNHIC": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_UMLREAQWOUZAGT": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_SJKITDWXCDGEBH": {
+      "rr": 0.25,
+      "rank": 4,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": false,
+      "any_same_fm": true
+    },
+    "P2_QHTPPGIHHCIUPA": {
+      "rr": 0.2,
+      "rank": 5,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": false,
+      "any_same_fm": true
+    },
+    "P2_LCKWFYWVSNSDKU": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_YQQATUNGTZXKJF": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P2_XBTAZILNJNEQIX": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    }
+  }
+}

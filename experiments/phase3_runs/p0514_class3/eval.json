@@ -1,0 +1,1817 @@
+{
+  "cohort": "class3_dev",
+  "workdir": "/home/gojo/casmi26/experiments/phase3_runs/p0514_class3",
+  "stages": [
+    {
+      "n": 199,
+      "mrr25": 0.058052,
+      "r1": 0.020101,
+      "r5": 0.110553,
+      "r25": 0.170854,
+      "same_fm_miss_of_top25_hits": 29,
+      "total_top25_miss_of_hits": 30,
+      "strata": {
+        "class3_hard_np": {
+          "n": 99,
+          "mrr25": 0.103644,
+          "r1": 0.040404,
+          "r5": 0.191919,
+          "r25": 0.30303
+        },
+        "class3_vt_reachable": {
+          "n": 100,
+          "mrr25": 0.012917,
+          "r1": 0.0,
+          "r5": 0.03,
+          "r25": 0.04
+        }
+      },
+      "stage": "after_cell_10"
+    },
+    {
+      "n": 199,
+      "mrr25": 0.060902,
+      "r1": 0.020101,
+      "r5": 0.135678,
+      "r25": 0.170854,
+      "same_fm_miss_of_top25_hits": 29,
+      "total_top25_miss_of_hits": 30,
+      "strata": {
+        "class3_hard_np": {
+          "n": 99,
+          "mrr25": 0.109456,
+          "r1": 0.040404,
+          "r5": 0.232323,
+          "r25": 0.30303
+        },
+        "class3_vt_reachable": {
+          "n": 100,
+          "mrr25": 0.012833,
+          "r1": 0.0,
+          "r5": 0.04,
+          "r25": 0.04
+        }
+      },
+      "stage": "after_cell_11"
+    },
+    {
+      "n": 199,
+      "mrr25": 0.038237,
+      "r1": 0.020101,
+      "r5": 0.040201,
+      "r25": 0.170854,
+      "same_fm_miss_of_top25_hits": 29,
+      "total_top25_miss_of_hits": 30,
+      "strata": {
+        "class3_hard_np": {
+          "n": 99,
+          "mrr25": 0.06732,
+          "r1": 0.040404,
+          "r5": 0.060606,
+          "r25": 0.30303
+        },
+        "class3_vt_reachable": {
+          "n": 100,
+          "mrr25": 0.009444,
+          "r1": 0.0,
+          "r5": 0.02,
+          "r25": 0.04
+        }
+      },
+      "stage": "after_cell_15"
+    },
+    {
+      "n": 199,
+      "mrr25": 0.038237,
+      "r1": 0.020101,
+      "r5": 0.040201,
+      "r25": 0.170854,
+      "same_fm_miss_of_top25_hits": 30,
+      "total_top25_miss_of_hits": 30,
+      "strata": {
+        "class3_hard_np": {
+          "n": 99,
+          "mrr25": 0.06732,
+          "r1": 0.040404,
+          "r5": 0.060606,
+          "r25": 0.30303
+        },
+        "class3_vt_reachable": {
+          "n": 100,
+          "mrr25": 0.009444,
+          "r1": 0.0,
+          "r5": 0.02,
+          "r25": 0.04
+        }
+      },
+      "stage": "after_cell_16"
+    },
+    {
+      "n": 199,
+      "mrr25": 0.043528,
+      "r1": 0.020101,
+      "r5": 0.060302,
+      "r25": 0.170854,
+      "same_fm_miss_of_top25_hits": 30,
+      "total_top25_miss_of_hits": 30,
+      "strata": {
+        "class3_hard_np": {
+          "n": 99,
+          "mrr25": 0.077113,
+          "r1": 0.040404,
+          "r5": 0.090909,
+          "r25": 0.30303
+        },
+        "class3_vt_reachable": {
+          "n": 100,
+          "mrr25": 0.010278,
+          "r1": 0.0,
+          "r5": 0.03,
+          "r25": 0.04
+        }
+      },
+      "stage": "after_cell_17"
+    },
+    {
+      "n": 199,
+      "mrr25": 0.043528,
+      "r1": 0.020101,
+      "r5": 0.060302,
+      "r25": 0.170854,
+      "same_fm_miss_of_top25_hits": 30,
+      "total_top25_miss_of_hits": 30,
+      "strata": {
+        "class3_hard_np": {
+          "n": 99,
+          "mrr25": 0.077113,
+          "r1": 0.040404,
+          "r5": 0.090909,
+          "r25": 0.30303
+        },
+        "class3_vt_reachable": {
+          "n": 100,
+          "mrr25": 0.010278,
+          "r1": 0.0,
+          "r5": 0.03,
+          "r25": 0.04
+        }
+      },
+      "stage": "after_cell_18"
+    },
+    {
+      "n": 199,
+      "mrr25": 0.049677,
+      "r1": 0.020101,
+      "r5": 0.080402,
+      "r25": 0.190955,
+      "same_fm_miss_of_top25_hits": 34,
+      "total_top25_miss_of_hits": 34,
+      "strata": {
+        "class3_hard_np": {
+          "n": 99,
+          "mrr25": 0.083582,
+          "r1": 0.040404,
+          "r5": 0.111111,
+          "r25": 0.323232
+        },
+        "class3_vt_reachable": {
+          "n": 100,
+          "mrr25": 0.016111,
+          "r1": 0.0,
+          "r5": 0.05,
+          "r25": 0.06
+        }
+      },
+      "stage": "after_cell_20"
+    },
+    {
+      "n": 199,
+      "mrr25": 0.054696,
+      "r1": 0.020101,
+      "r5": 0.110553,
+      "r25": 0.190955,
+      "same_fm_miss_of_top25_hits": 34,
+      "total_top25_miss_of_hits": 34,
+      "strata": {
+        "class3_hard_np": {
+          "n": 99,
+          "mrr25": 0.092268,
+          "r1": 0.040404,
+          "r5": 0.161616,
+          "r25": 0.323232
+        },
+        "class3_vt_reachable": {
+          "n": 100,
+          "mrr25": 0.0175,
+          "r1": 0.0,
+          "r5": 0.06,
+          "r25": 0.06
+        }
+      },
+      "stage": "after_cell_21"
+    },
+    {
+      "n": 199,
+      "mrr25": 0.056506,
+      "r1": 0.020101,
+      "r5": 0.115578,
+      "r25": 0.190955,
+      "same_fm_miss_of_top25_hits": 34,
+      "total_top25_miss_of_hits": 34,
+      "strata": {
+        "class3_hard_np": {
+          "n": 99,
+          "mrr25": 0.094728,
+          "r1": 0.040404,
+          "r5": 0.171717,
+          "r25": 0.323232
+        },
+        "class3_vt_reachable": {
+          "n": 100,
+          "mrr25": 0.018667,
+          "r1": 0.0,
+          "r5": 0.06,
+          "r25": 0.06
+        }
+      },
+      "stage": "after_cell_22"
+    },
+    {
+      "n": 199,
+      "mrr25": 0.056527,
+      "r1": 0.020101,
+      "r5": 0.115578,
+      "r25": 0.190955,
+      "same_fm_miss_of_top25_hits": 34,
+      "total_top25_miss_of_hits": 34,
+      "strata": {
+        "class3_hard_np": {
+          "n": 99,
+          "mrr25": 0.09477,
+          "r1": 0.040404,
+          "r5": 0.171717,
+          "r25": 0.323232
+        },
+        "class3_vt_reachable": {
+          "n": 100,
+          "mrr25": 0.018667,
+          "r1": 0.0,
+          "r5": 0.06,
+          "r25": 0.06
+        }
+      },
+      "stage": "after_cell_23"
+    },
+    {
+      "n": 199,
+      "mrr25": 0.054601,
+      "r1": 0.020101,
+      "r5": 0.110553,
+      "r25": 0.190955,
+      "same_fm_miss_of_top25_hits": 34,
+      "total_top25_miss_of_hits": 34,
+      "strata": {
+        "class3_hard_np": {
+          "n": 99,
+          "mrr25": 0.09477,
+          "r1": 0.040404,
+          "r5": 0.171717,
+          "r25": 0.323232
+        },
+        "class3_vt_reachable": {
+          "n": 100,
+          "mrr25": 0.014833,
+          "r1": 0.0,
+          "r5": 0.05,
+          "r25": 0.06
+        }
+      },
+      "stage": "after_cell_24"
+    },
+    {
+      "n": 199,
+      "mrr25": 0.05469,
+      "r1": 0.020101,
+      "r5": 0.110553,
+      "r25": 0.190955,
+      "same_fm_miss_of_top25_hits": 34,
+      "total_top25_miss_of_hits": 34,
+      "strata": {
+        "class3_hard_np": {
+          "n": 99,
+          "mrr25": 0.09495,
+          "r1": 0.040404,
+          "r5": 0.171717,
+          "r25": 0.323232
+        },
+        "class3_vt_reachable": {
+          "n": 100,
+          "mrr25": 0.014833,
+          "r1": 0.0,
+          "r5": 0.05,
+          "r25": 0.06
+        }
+      },
+      "stage": "after_cell_25"
+    },
+    {
+      "n": 199,
+      "mrr25": 0.055805,
+      "r1": 0.020101,
+      "r5": 0.110553,
+      "r25": 0.190955,
+      "same_fm_miss_of_top25_hits": 33,
+      "total_top25_miss_of_hits": 34,
+      "strata": {
+        "class3_hard_np": {
+          "n": 99,
+          "mrr25": 0.095002,
+          "r1": 0.040404,
+          "r5": 0.171717,
+          "r25": 0.323232
+        },
+        "class3_vt_reachable": {
+          "n": 100,
+          "mrr25": 0.017,
+          "r1": 0.0,
+          "r5": 0.05,
+          "r25": 0.06
+        }
+      },
+      "stage": "after_cell_26"
+    },
+    {
+      "n": 199,
+      "mrr25": 0.050986,
+      "r1": 0.025126,
+      "r5": 0.070352,
+      "r25": 0.190955,
+      "same_fm_miss_of_top25_hits": 32,
+      "total_top25_miss_of_hits": 33,
+      "strata": {
+        "class3_hard_np": {
+          "n": 99,
+          "mrr25": 0.089926,
+          "r1": 0.050505,
+          "r5": 0.111111,
+          "r25": 0.323232
+        },
+        "class3_vt_reachable": {
+          "n": 100,
+          "mrr25": 0.012436,
+          "r1": 0.0,
+          "r5": 0.03,
+          "r25": 0.06
+        }
+      },
+      "stage": "after_cell_27"
+    },
+    {
+      "n": 199,
+      "mrr25": 0.061775,
+      "r1": 0.025126,
+      "r5": 0.100503,
+      "r25": 0.190955,
+      "same_fm_miss_of_top25_hits": 32,
+      "total_top25_miss_of_hits": 33,
+      "strata": {
+        "class3_hard_np": {
+          "n": 99,
+          "mrr25": 0.105824,
+          "r1": 0.050505,
+          "r5": 0.151515,
+          "r25": 0.323232
+        },
+        "class3_vt_reachable": {
+          "n": 100,
+          "mrr25": 0.018167,
+          "r1": 0.0,
+          "r5": 0.05,
+          "r25": 0.06
+        }
+      },
+      "stage": "after_cell_29"
+    },
+    {
+      "n": 199,
+      "mrr25": 0.061775,
+      "r1": 0.025126,
+      "r5": 0.100503,
+      "r25": 0.190955,
+      "same_fm_miss_of_top25_hits": 32,
+      "total_top25_miss_of_hits": 33,
+      "strata": {
+        "class3_hard_np": {
+          "n": 99,
+          "mrr25": 0.105824,
+          "r1": 0.050505,
+          "r5": 0.151515,
+          "r25": 0.323232
+        },
+        "class3_vt_reachable": {
+          "n": 100,
+          "mrr25": 0.018167,
+          "r1": 0.0,
+          "r5": 0.05,
+          "r25": 0.06
+        }
+      },
+      "stage": "final_submission"
+    }
+  ],
+  "final_per_mol": {
+    "P3C3_SCFBGSGPHPMHTQ": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_JCBQMAPFEKQWRW": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_VWVNQRDAPOTBIU": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_XRLQWMWBQAODSG": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_HTJFLTUBTSOQEZ": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_OQYNGDLGMMVOQN": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_YIEASPZPSSZPTC": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_QHWOMNGYWPJFIM": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_XEAQIWGXBXCYFX": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_OAXIIBHAMRKGSF": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": false,
+      "any_same_fm": true
+    },
+    "P3C3_CYVIKFLSYJLHJL": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_NALFZAHNDIOQTC": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_KPUCHLYABYXSPB": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_YTKZIFKAIQQEAQ": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_XIGWIGGEHZNCIK": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_HOWLESRAMMGDBM": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_HYGWEFKGRDHHGE": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_RWAKRCXDZXDEAY": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_HRXPDOLZFDJBGC": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_RENBHAPFTROUGX": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_SQUYVPKYSJAHMR": {
+      "rr": 0.16666666666666666,
+      "rank": 6,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_GANMWCUEIQATQO": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_LVSKOCJAGFDWIM": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_YUZYGXYDAYMXSY": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_YBRLYDXMRTYLHY": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_GNDKSGIKDNIIJF": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_DBGTYOQHSIJXHT": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_BNEBOIFIFVCDMF": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_QAQAMLOYVGLUHE": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_XWEDEOFPRQATIM": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": false,
+      "any_same_fm": true
+    },
+    "P3C3_SRTNFAUNHLHPIH": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_ULIAKYPADLKXMI": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_KDUVXGNVHNNRER": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_FHXSDKCANZMPDS": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_AVNXMPVBNZUUBZ": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_CBJNLOVRAFQEQH": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_QKSFQEJGHCKRBC": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_RSYDZSWIEWXETH": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_JGHUPFWKMANXFE": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_KPXIBWGPZSPABK": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_FJYDHOKVONFFRL": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_RHBVZDYYQCBISY": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_KJTPMYZBMHBPKW": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_RCOKAMWYZJRJIR": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_RJCLXBZVZIFYKJ": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_BYOQWVNGBFDQSX": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_CRIGDZZADCTQMX": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_DXEIBOOYKMFGLA": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_GWVRGMRFFXBNQF": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_RFXRQULXCHXDKJ": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_FKBKZIWQGVGLHY": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_HETMWXJYSNCRKU": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_AOAFDBMOSMEAIU": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_DASIUDDNLPYAJD": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_LODKLPVOTIPEIQ": {
+      "rr": 0.2,
+      "rank": 5,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_BDVDJGMYOTZQMO": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_DTANSHDSVAWCEP": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_FZQWCAAYULYTSB": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_OJRIMLSFRHDCAD": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_PLPNYBADOOYZBX": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_KBSVUWYPUKOKOF": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_MEEKEUPWRXQMJE": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_OUJGPNWGUSPGQB": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_SJHFSZRFXYWBNT": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_FHEDHPLKATYFBX": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_LFWDJTMDAKHVBX": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_OUGDXHUZQYSKOT": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_QBPVGELSAYISDP": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_VNHWMMGIRUKEEB": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_ZWZHWBIJDFMLEY": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": false,
+      "any_same_fm": true
+    },
+    "P3C3_UNXIKFUVUYSMCF": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_KIDHWZJUCRJVML": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": false,
+      "any_same_fm": false
+    },
+    "P3C3_WOQLCGJTJHQNJZ": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_MZHRKWJQHGNCJG": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_SAVDQPKBXZOKJS": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_WQIWSKMGJQTQFM": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": false,
+      "any_same_fm": true
+    },
+    "P3C3_LEKDUJWCXZGFCE": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_OTKJMYFOAKDMHQ": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_HKODIGSRFALUTA": {
+      "rr": 0.2,
+      "rank": 5,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_GQGKUVJMWZLZEO": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_REBREPYCRRKYNB": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_UODSRBSLTUAYQH": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_SEHZFEQTMJKQKP": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_DINCBVIIDWSUPK": {
+      "rr": 0.25,
+      "rank": 4,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": false,
+      "any_same_fm": true
+    },
+    "P3C3_WOWHVBADDBWIBG": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_MMGSZVWBVXDLQI": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_IPIIDAKOJQKOPZ": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_VANZJPBQENIDIV": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_UNVJLKRYOBYNQB": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_CTUJEHJOZXGIIE": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_BGTJNVZIZHFUHG": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_AVJBNXSRDABEOM": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_NVIOVDPAGYIKIA": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_UKNPRYQDYJWCNO": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_QUODXUXBTLWTPJ": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_OUAOIOXCKDEPMJ": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_JBWRDAHZJMHSTD": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_FPPYNAQKRFJZPT": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_ZMOOBELKUHMBMI": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_UAUYDZQVOPDVOR": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_vt_reachable",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_ZBHRERABGSTQPS": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_IPKKHRVROFYTEK": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_JBSLOWBPDRZSMB": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_JNMALBXXJSWZQY": {
+      "rr": 0.06666666666666667,
+      "rank": 15,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_OAUREGNZECGNQS": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_QCOSIXQNZIBSKM": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_SGUKUZOVHSFKPH": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_ANSCENNXWQFDJG": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_PTQUTJMIUSUPLW": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_MLONDHJIZVGDPO": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": false,
+      "any_same_fm": true
+    },
+    "P3C3_NBSBUIQBEPROBM": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_PIJVFDBKTWXHHD": {
+      "rr": 0.3333333333333333,
+      "rank": 3,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_QSHWIQZFGQKFMA": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_KIHBGTRZFAVZRV": {
+      "rr": 0.09090909090909091,
+      "rank": 11,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_IWTJDVBNIUPPPB": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_LXBIFEVIBLOUGU": {
+      "rr": 0.3333333333333333,
+      "rank": 3,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_PAIBKVQNJKUVCE": {
+      "rr": 0.08333333333333333,
+      "rank": 12,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_JMSVCTWVEWCHDZ": {
+      "rr": 0.09090909090909091,
+      "rank": 11,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_RSSYYEQEOXSTLN": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_ITYPEBFAHIVOSK": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": false,
+      "any_same_fm": false
+    },
+    "P3C3_GKBWOXATOXYNRG": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_ZONJATNKKGGVSU": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_QWYNOTGFLNERCP": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": false,
+      "any_same_fm": false
+    },
+    "P3C3_GACSRZKCZGCRJX": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_INBHLTYBRKASIZ": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_PAFLSMZLRSPALU": {
+      "rr": 0.041666666666666664,
+      "rank": 24,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_XKIBNYJGNBTYMP": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_JOIDTHZGWZZGMU": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_IDYHKRQBCCKKSO": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_RFDMNXDDRXVJTM": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_YMXGETAKQNEFRX": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": false,
+      "any_same_fm": true
+    },
+    "P3C3_FZTCTTODSSJQQB": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": false,
+      "any_same_fm": true
+    },
+    "P3C3_IOXDNARANVBWEM": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_CFJMAERFDLWMJL": {
+      "rr": 0.1111111111111111,
+      "rank": 9,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_XJVDGWZMESEVTD": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_MMTWXUQMLQGAPC": {
+      "rr": 0.16666666666666666,
+      "rank": 6,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_DKEFQQPEVRYEMW": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": false,
+      "any_same_fm": false
+    },
+    "P3C3_WHPLQBQPUGBPJI": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": false,
+      "any_same_fm": false
+    },
+    "P3C3_GFYLSDSUCHVORB": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_SJNVRGHRZJFALE": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": false,
+      "any_same_fm": false
+    },
+    "P3C3_NWVVVBRKAWDGAB": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_HADQIRSOUZIFBL": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_MYVJSVSGFJDUAQ": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_AHUBGMIKOUFGDE": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": false,
+      "any_same_fm": false
+    },
+    "P3C3_KMROBKXFMBWHHE": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_KQNPFQTWMSNSAP": {
+      "rr": 0.25,
+      "rank": 4,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_RLSSMJSEOOYNOY": {
+      "rr": 0.09090909090909091,
+      "rank": 11,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_QRPSKGICZOQNNG": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_GCVROCDNUNQXAD": {
+      "rr": 0.16666666666666666,
+      "rank": 6,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_DTGZHCFJNDAHEN": {
+      "rr": 0.14285714285714285,
+      "rank": 7,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_GDGZMMDZJVKXTP": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_YLCJNMGKCHGJRF": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_XPOJSWHIKCNLEQ": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_SBHXYTNGIZCORC": {
+      "rr": 0.125,
+      "rank": 8,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_ZVFMDVFPBVFGPG": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_UXUFMIJZNYXWDX": {
+      "rr": 0.16666666666666666,
+      "rank": 6,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_KSXLKLPAJGKXSH": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_YGGZRFGMVXIZFR": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_XEVCTBKORYCFCZ": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_BYHVZDRLSCCTND": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_IXDHJNNHLVGCLC": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_OWGUBYRKZATRIT": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_ZORMCMFEBIUIRM": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_WMMOMSNMMDMSRB": {
+      "rr": 0.0625,
+      "rank": 16,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_GGQVPULXXVQLRT": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_SSSCMFCWHWCCEH": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_YJRWQNIRFXVBRB": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_TXFYYWHRTDECTR": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_QXNWZXMBUKUYMD": {
+      "rr": 0.25,
+      "rank": 4,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_IGCRLEDEQRIISS": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_ISDWYSGTYITCHG": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_MYYIAHXIVFADCU": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": false,
+      "any_same_fm": false
+    },
+    "P3C3_OHMWGMHIZWOKHV": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_MFTPZTQGJQXTIP": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_DBMJZOMNXBSRED": {
+      "rr": 0.2,
+      "rank": 5,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_WWUZIQQURGPMPG": {
+      "rr": 0.3333333333333333,
+      "rank": 3,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_XZFSMUXVAYCHFO": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_FLCVGMVLNHYJAW": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": false,
+      "any_same_fm": false
+    },
+    "P3C3_KYRVNWMVYQXFEU": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": false,
+      "any_same_fm": true
+    },
+    "P3C3_YPQNDHHCUQGPFN": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_HBRYKWADRULLHU": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_QMSXPSURJTUZMP": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_ZLACPIJRVKLLJM": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_WZJPGCHCOHYLMB": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_KJUYGRKBLRHDHL": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_CNPMAFLUEHEXRE": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_GYBRMQYCKSSXID": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_FTQDJVZNPJRVPG": {
+      "rr": 0.041666666666666664,
+      "rank": 24,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_UDPGUMQDCGORJQ": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_MDANKDOWSFZFRG": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_NIGWURVKGDGBRS": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_KSCFJBIXMNOVSH": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_YAGYBNOEVSEGSL": {
+      "rr": 0.07142857142857142,
+      "rank": 14,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_CCCPQTCGPQONAG": {
+      "rr": 0.09090909090909091,
+      "rank": 11,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_NTRHFSRAAXRZLC": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": false,
+      "any_same_fm": false
+    },
+    "P3C3_MMDLQPKGJNEWIM": {
+      "rr": 0.16666666666666666,
+      "rank": 6,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_CXENHBSYCFFKJS": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C3_JSYDBTWJIIAZPU": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": false,
+      "any_same_fm": false
+    },
+    "P3C3_FFEARJCKVFRZRR": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "class3_hard_np",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    }
+  }
+}

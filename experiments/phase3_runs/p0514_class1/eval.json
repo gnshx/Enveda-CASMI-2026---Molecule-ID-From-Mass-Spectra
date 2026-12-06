@@ -1,0 +1,1658 @@
+{
+  "cohort": "class1_dev",
+  "workdir": "/home/gojo/casmi26/experiments/phase3_runs/p0514_class1",
+  "stages": [
+    {
+      "n": 180,
+      "mrr25": 0.883426,
+      "r1": 0.838889,
+      "r5": 0.95,
+      "r25": 0.95,
+      "same_fm_miss_of_top25_hits": 19,
+      "total_top25_miss_of_hits": 20,
+      "strata": {
+        "enveda180_timstof": {
+          "n": 90,
+          "mrr25": 0.964259,
+          "r1": 0.944444,
+          "r5": 1.0,
+          "r25": 1.0
+        },
+        "np_public_libs": {
+          "n": 90,
+          "mrr25": 0.802593,
+          "r1": 0.733333,
+          "r5": 0.9,
+          "r25": 0.9
+        }
+      },
+      "stage": "after_cell_10"
+    },
+    {
+      "n": 180,
+      "mrr25": 0.884815,
+      "r1": 0.838889,
+      "r5": 0.95,
+      "r25": 0.95,
+      "same_fm_miss_of_top25_hits": 19,
+      "total_top25_miss_of_hits": 20,
+      "strata": {
+        "enveda180_timstof": {
+          "n": 90,
+          "mrr25": 0.964259,
+          "r1": 0.944444,
+          "r5": 1.0,
+          "r25": 1.0
+        },
+        "np_public_libs": {
+          "n": 90,
+          "mrr25": 0.80537,
+          "r1": 0.733333,
+          "r5": 0.9,
+          "r25": 0.9
+        }
+      },
+      "stage": "after_cell_11"
+    },
+    {
+      "n": 180,
+      "mrr25": 0.883426,
+      "r1": 0.838889,
+      "r5": 0.95,
+      "r25": 0.95,
+      "same_fm_miss_of_top25_hits": 19,
+      "total_top25_miss_of_hits": 20,
+      "strata": {
+        "enveda180_timstof": {
+          "n": 90,
+          "mrr25": 0.963704,
+          "r1": 0.944444,
+          "r5": 1.0,
+          "r25": 1.0
+        },
+        "np_public_libs": {
+          "n": 90,
+          "mrr25": 0.803148,
+          "r1": 0.733333,
+          "r5": 0.9,
+          "r25": 0.9
+        }
+      },
+      "stage": "after_cell_15"
+    },
+    {
+      "n": 180,
+      "mrr25": 0.883426,
+      "r1": 0.838889,
+      "r5": 0.95,
+      "r25": 0.95,
+      "same_fm_miss_of_top25_hits": 19,
+      "total_top25_miss_of_hits": 20,
+      "strata": {
+        "enveda180_timstof": {
+          "n": 90,
+          "mrr25": 0.963704,
+          "r1": 0.944444,
+          "r5": 1.0,
+          "r25": 1.0
+        },
+        "np_public_libs": {
+          "n": 90,
+          "mrr25": 0.803148,
+          "r1": 0.733333,
+          "r5": 0.9,
+          "r25": 0.9
+        }
+      },
+      "stage": "after_cell_16"
+    },
+    {
+      "n": 180,
+      "mrr25": 0.883426,
+      "r1": 0.838889,
+      "r5": 0.95,
+      "r25": 0.95,
+      "same_fm_miss_of_top25_hits": 19,
+      "total_top25_miss_of_hits": 20,
+      "strata": {
+        "enveda180_timstof": {
+          "n": 90,
+          "mrr25": 0.963704,
+          "r1": 0.944444,
+          "r5": 1.0,
+          "r25": 1.0
+        },
+        "np_public_libs": {
+          "n": 90,
+          "mrr25": 0.803148,
+          "r1": 0.733333,
+          "r5": 0.9,
+          "r25": 0.9
+        }
+      },
+      "stage": "after_cell_17"
+    },
+    {
+      "n": 180,
+      "mrr25": 0.895278,
+      "r1": 0.855556,
+      "r5": 0.95,
+      "r25": 0.95,
+      "same_fm_miss_of_top25_hits": 16,
+      "total_top25_miss_of_hits": 17,
+      "strata": {
+        "enveda180_timstof": {
+          "n": 90,
+          "mrr25": 0.963704,
+          "r1": 0.944444,
+          "r5": 1.0,
+          "r25": 1.0
+        },
+        "np_public_libs": {
+          "n": 90,
+          "mrr25": 0.826852,
+          "r1": 0.766667,
+          "r5": 0.9,
+          "r25": 0.9
+        }
+      },
+      "stage": "after_cell_18"
+    },
+    {
+      "n": 180,
+      "mrr25": 0.89496,
+      "r1": 0.855556,
+      "r5": 0.944444,
+      "r25": 0.95,
+      "same_fm_miss_of_top25_hits": 16,
+      "total_top25_miss_of_hits": 17,
+      "strata": {
+        "enveda180_timstof": {
+          "n": 90,
+          "mrr25": 0.963069,
+          "r1": 0.944444,
+          "r5": 0.988889,
+          "r25": 1.0
+        },
+        "np_public_libs": {
+          "n": 90,
+          "mrr25": 0.826852,
+          "r1": 0.766667,
+          "r5": 0.9,
+          "r25": 0.9
+        }
+      },
+      "stage": "after_cell_20"
+    },
+    {
+      "n": 180,
+      "mrr25": 0.894312,
+      "r1": 0.855556,
+      "r5": 0.938889,
+      "r25": 0.95,
+      "same_fm_miss_of_top25_hits": 16,
+      "total_top25_miss_of_hits": 17,
+      "strata": {
+        "enveda180_timstof": {
+          "n": 90,
+          "mrr25": 0.962698,
+          "r1": 0.944444,
+          "r5": 0.977778,
+          "r25": 1.0
+        },
+        "np_public_libs": {
+          "n": 90,
+          "mrr25": 0.825926,
+          "r1": 0.766667,
+          "r5": 0.9,
+          "r25": 0.9
+        }
+      },
+      "stage": "after_cell_21"
+    },
+    {
+      "n": 180,
+      "mrr25": 0.892976,
+      "r1": 0.855556,
+      "r5": 0.933333,
+      "r25": 0.95,
+      "same_fm_miss_of_top25_hits": 16,
+      "total_top25_miss_of_hits": 17,
+      "strata": {
+        "enveda180_timstof": {
+          "n": 90,
+          "mrr25": 0.96455,
+          "r1": 0.944444,
+          "r5": 0.977778,
+          "r25": 1.0
+        },
+        "np_public_libs": {
+          "n": 90,
+          "mrr25": 0.821402,
+          "r1": 0.766667,
+          "r5": 0.888889,
+          "r25": 0.9
+        }
+      },
+      "stage": "after_cell_22"
+    },
+    {
+      "n": 180,
+      "mrr25": 0.877985,
+      "r1": 0.827778,
+      "r5": 0.933333,
+      "r25": 0.95,
+      "same_fm_miss_of_top25_hits": 17,
+      "total_top25_miss_of_hits": 22,
+      "strata": {
+        "enveda180_timstof": {
+          "n": 90,
+          "mrr25": 0.934568,
+          "r1": 0.888889,
+          "r5": 0.977778,
+          "r25": 1.0
+        },
+        "np_public_libs": {
+          "n": 90,
+          "mrr25": 0.821402,
+          "r1": 0.766667,
+          "r5": 0.888889,
+          "r25": 0.9
+        }
+      },
+      "stage": "after_cell_24"
+    },
+    {
+      "n": 180,
+      "mrr25": 0.877707,
+      "r1": 0.827778,
+      "r5": 0.933333,
+      "r25": 0.95,
+      "same_fm_miss_of_top25_hits": 17,
+      "total_top25_miss_of_hits": 22,
+      "strata": {
+        "enveda180_timstof": {
+          "n": 90,
+          "mrr25": 0.934568,
+          "r1": 0.888889,
+          "r5": 0.977778,
+          "r25": 1.0
+        },
+        "np_public_libs": {
+          "n": 90,
+          "mrr25": 0.820847,
+          "r1": 0.766667,
+          "r5": 0.888889,
+          "r25": 0.9
+        }
+      },
+      "stage": "after_cell_25"
+    },
+    {
+      "n": 180,
+      "mrr25": 0.434924,
+      "r1": 0.383333,
+      "r5": 0.444444,
+      "r25": 0.95,
+      "same_fm_miss_of_top25_hits": 84,
+      "total_top25_miss_of_hits": 102,
+      "strata": {
+        "enveda180_timstof": {
+          "n": 90,
+          "mrr25": 0.049002,
+          "r1": 0.0,
+          "r5": 0.0,
+          "r25": 1.0
+        },
+        "np_public_libs": {
+          "n": 90,
+          "mrr25": 0.820847,
+          "r1": 0.766667,
+          "r5": 0.888889,
+          "r25": 0.9
+        }
+      },
+      "stage": "after_cell_26"
+    },
+    {
+      "n": 180,
+      "mrr25": 0.404407,
+      "r1": 0.372222,
+      "r5": 0.427778,
+      "r25": 0.55,
+      "same_fm_miss_of_top25_hits": 30,
+      "total_top25_miss_of_hits": 32,
+      "strata": {
+        "enveda180_timstof": {
+          "n": 90,
+          "mrr25": 0.009057,
+          "r1": 0.0,
+          "r5": 0.0,
+          "r25": 0.2
+        },
+        "np_public_libs": {
+          "n": 90,
+          "mrr25": 0.799757,
+          "r1": 0.744444,
+          "r5": 0.855556,
+          "r25": 0.9
+        }
+      },
+      "stage": "after_cell_27"
+    },
+    {
+      "n": 180,
+      "mrr25": 0.420666,
+      "r1": 0.372222,
+      "r5": 0.488889,
+      "r25": 0.55,
+      "same_fm_miss_of_top25_hits": 30,
+      "total_top25_miss_of_hits": 32,
+      "strata": {
+        "enveda180_timstof": {
+          "n": 90,
+          "mrr25": 0.045027,
+          "r1": 0.0,
+          "r5": 0.122222,
+          "r25": 0.2
+        },
+        "np_public_libs": {
+          "n": 90,
+          "mrr25": 0.796306,
+          "r1": 0.744444,
+          "r5": 0.855556,
+          "r25": 0.9
+        }
+      },
+      "stage": "after_cell_29"
+    },
+    {
+      "n": 180,
+      "mrr25": 0.420666,
+      "r1": 0.372222,
+      "r5": 0.488889,
+      "r25": 0.55,
+      "same_fm_miss_of_top25_hits": 30,
+      "total_top25_miss_of_hits": 32,
+      "strata": {
+        "enveda180_timstof": {
+          "n": 90,
+          "mrr25": 0.045027,
+          "r1": 0.0,
+          "r5": 0.122222,
+          "r25": 0.2
+        },
+        "np_public_libs": {
+          "n": 90,
+          "mrr25": 0.796306,
+          "r1": 0.744444,
+          "r5": 0.855556,
+          "r25": 0.9
+        }
+      },
+      "stage": "final_submission"
+    }
+  ],
+  "final_per_mol": {
+    "P3C1_JWWNPLQTKHFCBH": {
+      "rr": 0.2,
+      "rank": 5,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_BKVDDHBXNJPLGG": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_MCKHEGRSLGQDSM": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_ANWHCRBGBRCPJQ": {
+      "rr": 0.08333333333333333,
+      "rank": 12,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_YQBUPESQAYFVJX": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_BLGGDLRPFZPPQE": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_JIKALLDISHOOIX": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_KXOFMGIZOVAFFO": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_AFOCPWYXWQQJPY": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_XQXMMVFAZYCTQS": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_BQKKUOSVOXNUKQ": {
+      "rr": 0.25,
+      "rank": 4,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_QYJRCWHUNNTGTG": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_MVVSIYODHKWKIH": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_IOFDDVLXOBHRNK": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_WGRQVWCOXZZGGD": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_ODYFHMSBPBMVFS": {
+      "rr": 0.16666666666666666,
+      "rank": 6,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_UFKPWMXNXCLHQK": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_ONFHINYOSORAOO": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_UCPOZUQLCIUGCZ": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_BUJLETRUXHFDHO": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_DUPGNGLRVYFVHI": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_SIJULJQKEMRFSH": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_PDVTUXMUMBWFMQ": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_KIELBIURGFQKLA": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_FWHOLBYQQDWRTB": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_VITLXTFEGTZXNB": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_DYAOTBLQBWUTDD": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_OTSSGZBNHUJGMP": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_DXOBPEYHNIOWKH": {
+      "rr": 0.14285714285714285,
+      "rank": 7,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_UAMOTGDBMHDPMO": {
+      "rr": 0.3333333333333333,
+      "rank": 3,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_SCIOIDKNXQHGLX": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_CHEHTGXSMGBDHB": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_FVIFINJLDZSOQG": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_LGWAQIPSJVPROH": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_NZPUIPXVHKYBCM": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_MSQLFSKNTWRZOM": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_NCZRCYWIQKAJJA": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_CDIXXPXJTJWVRE": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_PYVMYSMPAGKQQH": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_CPSADOJWPDVVGP": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_XMBVORICBNUXRD": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_JAPAZIGDMRJLFX": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_ARLBFEFMLWRMOL": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": false,
+      "any_same_fm": true
+    },
+    "P3C1_FLMOQEXCAVZZJX": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_VKKJUATXEYDEGB": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_AFIBYXBTPOKWAY": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_XNQSUZDTPAQFBJ": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_CVXVTQPHSQJZIZ": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_JZQIZPLDDCURKS": {
+      "rr": 0.07142857142857142,
+      "rank": 14,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_KQWZOEFUZKQHIB": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_GVQNYYVFIZNUCL": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_BTZYIFYXMMUREO": {
+      "rr": 0.09090909090909091,
+      "rank": 11,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_TUGWCGOKFWEHSR": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_OYBVUNLJGYBZLS": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_DJTBPQGTBDPOHK": {
+      "rr": 0.05555555555555555,
+      "rank": 18,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_JOVKDFZRSZHZSD": {
+      "rr": 0.25,
+      "rank": 4,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_KBETURRKPZGFFB": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_MMLYTIKMADFPEV": {
+      "rr": 0.25,
+      "rank": 4,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_TXNGBZFIIDHDFM": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_ISIYGEJYGFJTSD": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_ZFMFJHFFDFBTOR": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_KKBDYLBYKDJRNL": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_ZMBDQTFWDMJRPU": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_NRTGEJCQXUQZFM": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_ACBPYGWTRFBYMP": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_OIHWTKARUFSGIN": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_LHGOIFNILWUSTG": {
+      "rr": 0.3333333333333333,
+      "rank": 3,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": false,
+      "any_same_fm": true
+    },
+    "P3C1_AOKWPCIJIIWQAT": {
+      "rr": 0.25,
+      "rank": 4,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_ZVKHAOPLDSPBDH": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_UUVCFGNAOUPLMA": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_DGSDKDBXTYDCQD": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_RZAZHLZTVYGNDN": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_UFKUBUCJIYVPJF": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_ZPJVCDPNYULRCG": {
+      "rr": 0.041666666666666664,
+      "rank": 24,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_PNEVHEXERAKZBI": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_DCVIIMVVHXZVHV": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_BCDOPXWNOXBDPK": {
+      "rr": 0.3333333333333333,
+      "rank": 3,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_DKIYYRISYXXXBP": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_IBALQDXOQAMAFB": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_QTHGTBCIEVAECV": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": false,
+      "any_same_fm": true
+    },
+    "P3C1_FULJBGSOLGHKMI": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": false,
+      "any_same_fm": true
+    },
+    "P3C1_PTDAEIGWDUEFEK": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": false,
+      "any_same_fm": true
+    },
+    "P3C1_KPQPQGFTWKCAAD": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_ZASAPXQHOLTMDT": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_KDRSOJDGVITCEF": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_LAVWPIJHUWQOJV": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_RUTNBNNAJHNMLN": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_IULUCRDOTMKRMH": {
+      "rr": 0.2,
+      "rank": 5,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_MGXZHKXSRTUWCW": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": false,
+      "any_same_fm": true
+    },
+    "P3C1_NGNIVJLYODSVBB": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "enveda180_timstof",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_AWUCVROLDVIAJX": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "np_public_libs",
+      "top1_same_fm": false,
+      "any_same_fm": false
+    },
+    "P3C1_QZGOQORSUIQVIR": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_DTOSIQBPPRVQHS": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_FURUXTVZLHCCNA": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_ADFWQBGTDJIESE": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_APMICFQMLNFXRZ": {
+      "rr": 0.0625,
+      "rank": 16,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_NNDOCYLWULORAM": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_OKWRDLQBKAOJNC": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_GWWXUPZJMZQFHK": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_WGUHOBJSLARYHD": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_CVULDJMCSSACEO": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_GGQGUBWFVKJOER": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_CKASNEFFHUIZEG": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_NDUAXKHGCJIYEQ": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_QYTFUUGRKFACBM": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_UFIVEPVSAGBUSI": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_YPZRWBKMTBYPTK": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "np_public_libs",
+      "top1_same_fm": false,
+      "any_same_fm": false
+    },
+    "P3C1_ACGHJVZDNQZJOV": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_KJDLCCSAVYUQIT": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_PCSKKIUURRTAEM": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_URMVEUAWRUQHON": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_MVWPTZQHBOWRTF": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_OVBAGMZLGLXSBN": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_AVJNWIDNAJCPRK": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_YLEKEQNOOIMZQM": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_MXEIKUWMKSYEII": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_JUUBCHWRXWPFFH": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_LDBVYQSHIPCQPT": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_UWJVJLWDSPPSSD": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_DLHZVTVUHATYAU": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_MMXZSJMASHPLLR": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_POLBLONFVZXVPI": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_MSWRFBPAGLGJCX": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_KQBVSIZPUWODNU": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_SFVVQRJOGUKCEG": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_WBLZUCOIBUDNBV": {
+      "rr": 0.25,
+      "rank": 4,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_KHPXUQMNIQBQEV": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_RDECBWLKMPEKPM": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_LTJSBYAKDOGXLX": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_YNMYHRYTRCKSMI": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_BNVLXJXRCARHAN": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "np_public_libs",
+      "top1_same_fm": false,
+      "any_same_fm": false
+    },
+    "P3C1_CZEMYYICWZPENF": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "np_public_libs",
+      "top1_same_fm": false,
+      "any_same_fm": false
+    },
+    "P3C1_IERHLVCPSMICTF": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "np_public_libs",
+      "top1_same_fm": false,
+      "any_same_fm": false
+    },
+    "P3C1_BSLRSZZCUIZWND": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_RDHQFKQIGNGIED": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "np_public_libs",
+      "top1_same_fm": false,
+      "any_same_fm": true
+    },
+    "P3C1_MOLWVPJZUNCMGV": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_ZULSSCAFEXMMQF": {
+      "rr": 0.058823529411764705,
+      "rank": 17,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_LADPNODMUXOPRG": {
+      "rr": 0.05263157894736842,
+      "rank": 19,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_QIWWLKDHHMGRQL": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_CRBZVDLXAIFERF": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "np_public_libs",
+      "top1_same_fm": false,
+      "any_same_fm": false
+    },
+    "P3C1_ZIYVHBGGAOATLY": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_YSPNHJIQHQTTOK": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_AQDQRSAVDNFBEA": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_VBZYLQJSPMDPOO": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_NZRLODDQFPZTPM": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_HRMRFDICIWSDDC": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_CCQDWIRWKWIUKK": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "np_public_libs",
+      "top1_same_fm": false,
+      "any_same_fm": false
+    },
+    "P3C1_NEQVOBXBOFZEMR": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "np_public_libs",
+      "top1_same_fm": false,
+      "any_same_fm": false
+    },
+    "P3C1_ZWPODTIRGFOENJ": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_NYTZRFVFIRTFIX": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_QUVGEKPNSCFQIR": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_NARQRJFIZNOSJV": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_GCDBEYOJCZLKMC": {
+      "rr": 0.5,
+      "rank": 2,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_GZYPWOGIYAIIPV": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_WSQWAMGRHJQANC": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_BCIUAQVTZYTSHZ": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_IVOBIIPKUUYUPR": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_QQEILXDLZRLTME": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_CQSLTKIXAJTQGA": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_UPWGQKDVAURUGE": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_ZZLQHXCRRMUGQJ": {
+      "rr": 0.3333333333333333,
+      "rank": 3,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_XFTFIFNAWKMLKL": {
+      "rr": 0.3333333333333333,
+      "rank": 3,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_WQXXXVRAFAKQJM": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_GAUPAOVCTWBVKC": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_OUGZTEBDFKLHPZ": {
+      "rr": 0.07692307692307693,
+      "rank": 13,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_PESKGJQREUXSRR": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_RNKSNIBMTUYWSH": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_BYWWNDLILWPPJP": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_HDHVLYXLWIMGEO": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_QAUDHOGPLBDVAX": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_FZAQRVWPQCXSPC": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_HLBZSQOUBVLLLL": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_HWQMZFOQOHARND": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_FHIREUBIEIPPMC": {
+      "rr": 0.0,
+      "rank": null,
+      "stratum": "np_public_libs",
+      "top1_same_fm": false,
+      "any_same_fm": false
+    },
+    "P3C1_COHHGQPQHHUMDG": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_VPRPYNVJJXOFKZ": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_XLYMOEINVGRTEX": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_NPNUFJAVOOONJE": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_XJTWLFBHBFSVRS": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    },
+    "P3C1_CEIUIHOQDSVZJQ": {
+      "rr": 1.0,
+      "rank": 1,
+      "stratum": "np_public_libs",
+      "top1_same_fm": true,
+      "any_same_fm": true
+    }
+  }
+}

@@ -43,3 +43,25 @@ research_kernels/
 # Local Phase 2 venv and raw run caches
 .venv_v42/
 experiments/phase2_runs/
+# Phase 3 large experiment artifacts & raw logs (keep summary JSONs & challenger code only)
+*.log
+experiments/phase3_runs/*
+!experiments/phase3_runs/v53_ablation_summary.json
+!experiments/phase3_runs/v54_crossclass/
+experiments/phase3_runs/v54_crossclass/*
+!experiments/phase3_runs/v54_crossclass/v54_crossclass_summary.json
+!experiments/phase3_runs/v54_crossclass/v54_cell30.py
+!experiments/phase3_runs/v54_crossclass/v54_lr_model.json
+!experiments/phase3_runs/v54_crossclass/v54_lgb_ranker.txt
+!experiments/phase3_runs/p0514_class1/
+experiments/phase3_runs/p0514_class1/*
+!experiments/phase3_runs/p0514_class1/eval.json
+!experiments/phase3_runs/p0514_dev400/
+experiments/phase3_runs/p0514_dev400/*
+!experiments/phase3_runs/p0514_dev400/eval.json
+!experiments/phase3_runs/p0514_class3/
+experiments/phase3_runs/p0514_class3/*
+!experiments/phase3_runs/p0514_class3/eval.json
+!experiments/phase3_runs/lockbox_v54_v53s/
+experiments/phase3_runs/lockbox_v54_v53s/*
+!experiments/phase3_runs/lockbox_v54_v53s/eval.json

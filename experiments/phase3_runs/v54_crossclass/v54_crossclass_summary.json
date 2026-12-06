@@ -1,0 +1,1435 @@
+{
+  "baseline_0514": {
+    "class1": {
+      "n": 180,
+      "mrr25": 0.420666,
+      "r1": 0.372222,
+      "r5": 0.488889,
+      "r25": 0.55,
+      "same_fm_miss_of_top25_hits": 30,
+      "total_top25_miss_of_hits": 32,
+      "strata": {
+        "enveda180_timstof": {
+          "n": 90,
+          "mrr25": 0.045027,
+          "r1": 0.0,
+          "r5": 0.122222,
+          "r25": 0.2
+        },
+        "np_public_libs": {
+          "n": 90,
+          "mrr25": 0.796306,
+          "r1": 0.744444,
+          "r5": 0.855556,
+          "r25": 0.9
+        }
+      }
+    },
+    "class2": {
+      "n": 394,
+      "mrr25": 0.774804,
+      "r1": 0.695431,
+      "r5": 0.878173,
+      "r25": 0.949239,
+      "same_fm_miss_of_top25_hits": 91,
+      "total_top25_miss_of_hits": 100,
+      "strata": {
+        "enveda180_timstof": {
+          "n": 199,
+          "mrr25": 0.836139,
+          "r1": 0.763819,
+          "r5": 0.949749,
+          "r25": 1.0
+        },
+        "enveda_np_timstof": {
+          "n": 18,
+          "mrr25": 0.972222,
+          "r1": 0.944444,
+          "r5": 1.0,
+          "r25": 1.0
+        },
+        "np_public_libs": {
+          "n": 177,
+          "mrr25": 0.685769,
+          "r1": 0.59322,
+          "r5": 0.785311,
+          "r25": 0.887006
+        }
+      }
+    },
+    "class3": {
+      "n": 199,
+      "mrr25": 0.061775,
+      "r1": 0.025126,
+      "r5": 0.100503,
+      "r25": 0.190955,
+      "same_fm_miss_of_top25_hits": 32,
+      "total_top25_miss_of_hits": 33,
+      "strata": {
+        "class3_hard_np": {
+          "n": 99,
+          "mrr25": 0.105824,
+          "r1": 0.050505,
+          "r5": 0.151515,
+          "r25": 0.323232
+        },
+        "class3_vt_reachable": {
+          "n": 100,
+          "mrr25": 0.018167,
+          "r1": 0.0,
+          "r5": 0.05,
+          "r25": 0.06
+        }
+      }
+    }
+  },
+  "models": {
+    "V54_Forward_Phys_LR": {
+      "cohorts": {
+        "class1": {
+          "metrics": {
+            "n": 180,
+            "mrr25": 0.428998,
+            "r1": 0.377778,
+            "r5": 0.5,
+            "r25": 0.55,
+            "same_fm_miss_of_top25_hits": 29,
+            "total_top25_miss_of_hits": 31,
+            "strata": {
+              "enveda180_timstof": {
+                "n": 90,
+                "mrr25": 0.061504,
+                "r1": 0.011111,
+                "r5": 0.144444,
+                "r25": 0.2
+              },
+              "np_public_libs": {
+                "n": 90,
+                "mrr25": 0.796492,
+                "r1": 0.744444,
+                "r5": 0.855556,
+                "r25": 0.9
+              }
+            }
+          },
+          "vs_0514": {
+            "delta_mrr": 0.008331,
+            "ci95": [
+              0.001387,
+              0.017865
+            ],
+            "p_win": 0.995,
+            "improved_mols": 12,
+            "regressed_mols": 3,
+            "unchanged_mols": 165
+          }
+        },
+        "class2": {
+          "metrics": {
+            "n": 394,
+            "mrr25": 0.779818,
+            "r1": 0.703046,
+            "r5": 0.873096,
+            "r25": 0.949239,
+            "same_fm_miss_of_top25_hits": 88,
+            "total_top25_miss_of_hits": 97,
+            "strata": {
+              "enveda180_timstof": {
+                "n": 199,
+                "mrr25": 0.848765,
+                "r1": 0.778894,
+                "r5": 0.944724,
+                "r25": 1.0
+              },
+              "enveda_np_timstof": {
+                "n": 18,
+                "mrr25": 0.972222,
+                "r1": 0.944444,
+                "r5": 1.0,
+                "r25": 1.0
+              },
+              "np_public_libs": {
+                "n": 177,
+                "mrr25": 0.682735,
+                "r1": 0.59322,
+                "r5": 0.779661,
+                "r25": 0.887006
+              }
+            }
+          },
+          "vs_0514": {
+            "delta_mrr": 0.005014,
+            "ci95": [
+              -0.002849,
+              0.013199
+            ],
+            "p_win": 0.8875,
+            "improved_mols": 26,
+            "regressed_mols": 18,
+            "unchanged_mols": 350
+          }
+        },
+        "class3": {
+          "metrics": {
+            "n": 199,
+            "mrr25": 0.065116,
+            "r1": 0.025126,
+            "r5": 0.115578,
+            "r25": 0.190955,
+            "same_fm_miss_of_top25_hits": 32,
+            "total_top25_miss_of_hits": 33,
+            "strata": {
+              "class3_hard_np": {
+                "n": 99,
+                "mrr25": 0.112034,
+                "r1": 0.050505,
+                "r5": 0.181818,
+                "r25": 0.323232
+              },
+              "class3_vt_reachable": {
+                "n": 100,
+                "mrr25": 0.018667,
+                "r1": 0.0,
+                "r5": 0.05,
+                "r25": 0.06
+              }
+            }
+          },
+          "vs_0514": {
+            "delta_mrr": 0.003341,
+            "ci95": [
+              0.000745,
+              0.006575
+            ],
+            "p_win": 0.997,
+            "improved_mols": 16,
+            "regressed_mols": 4,
+            "unchanged_mols": 179
+          }
+        }
+      },
+      "mixtures": {
+        "25_40_35": 0.44197,
+        "20_50_30": 0.49524,
+        "30_45_25": 0.4959
+      },
+      "features": [
+        "z_inv_rank",
+        "z_ice",
+        "diff0_ice",
+        "ice_cov_flag",
+        "z_gl",
+        "diff0_gl",
+        "gl_cov_flag",
+        "z_ice_gl_prod",
+        "z_ice_gl_min",
+        "z_phys",
+        "excl_gain",
+        "excl_loss",
+        "excl_net",
+        "excl_n_peaks",
+        "excl_ce_consist",
+        "excl_pol_agree",
+        "tan_to_g0"
+      ]
+    },
+    "V54_Forward_Phys_LGB": {
+      "cohorts": {
+        "class1": {
+          "metrics": {
+            "n": 180,
+            "mrr25": 0.425394,
+            "r1": 0.372222,
+            "r5": 0.5,
+            "r25": 0.55,
+            "same_fm_miss_of_top25_hits": 30,
+            "total_top25_miss_of_hits": 32,
+            "strata": {
+              "enveda180_timstof": {
+                "n": 90,
+                "mrr25": 0.06542,
+                "r1": 0.011111,
+                "r5": 0.144444,
+                "r25": 0.2
+              },
+              "np_public_libs": {
+                "n": 90,
+                "mrr25": 0.785367,
+                "r1": 0.733333,
+                "r5": 0.855556,
+                "r25": 0.9
+              }
+            }
+          },
+          "vs_0514": {
+            "delta_mrr": 0.004727,
+            "ci95": [
+              -0.009418,
+              0.019105
+            ],
+            "p_win": 0.758,
+            "improved_mols": 14,
+            "regressed_mols": 8,
+            "unchanged_mols": 158
+          }
+        },
+        "class2": {
+          "metrics": {
+            "n": 394,
+            "mrr25": 0.773459,
+            "r1": 0.692893,
+            "r5": 0.888325,
+            "r25": 0.949239,
+            "same_fm_miss_of_top25_hits": 92,
+            "total_top25_miss_of_hits": 101,
+            "strata": {
+              "enveda180_timstof": {
+                "n": 199,
+                "mrr25": 0.8414,
+                "r1": 0.768844,
+                "r5": 0.949749,
+                "r25": 1.0
+              },
+              "enveda_np_timstof": {
+                "n": 18,
+                "mrr25": 0.972222,
+                "r1": 0.944444,
+                "r5": 1.0,
+                "r25": 1.0
+              },
+              "np_public_libs": {
+                "n": 177,
+                "mrr25": 0.676861,
+                "r1": 0.581921,
+                "r5": 0.80791,
+                "r25": 0.887006
+              }
+            }
+          },
+          "vs_0514": {
+            "delta_mrr": -0.001345,
+            "ci95": [
+              -0.009126,
+              0.006475
+            ],
+            "p_win": 0.3715,
+            "improved_mols": 25,
+            "regressed_mols": 24,
+            "unchanged_mols": 345
+          }
+        },
+        "class3": {
+          "metrics": {
+            "n": 199,
+            "mrr25": 0.067324,
+            "r1": 0.025126,
+            "r5": 0.120603,
+            "r25": 0.190955,
+            "same_fm_miss_of_top25_hits": 32,
+            "total_top25_miss_of_hits": 33,
+            "strata": {
+              "class3_hard_np": {
+                "n": 99,
+                "mrr25": 0.115295,
+                "r1": 0.050505,
+                "r5": 0.181818,
+                "r25": 0.323232
+              },
+              "class3_vt_reachable": {
+                "n": 100,
+                "mrr25": 0.019833,
+                "r1": 0.0,
+                "r5": 0.06,
+                "r25": 0.06
+              }
+            }
+          },
+          "vs_0514": {
+            "delta_mrr": 0.005549,
+            "ci95": [
+              0.000735,
+              0.011837
+            ],
+            "p_win": 0.9925,
+            "improved_mols": 12,
+            "regressed_mols": 7,
+            "unchanged_mols": 180
+          }
+        }
+      },
+      "mixtures": {
+        "25_40_35": 0.4393,
+        "20_50_30": 0.49201,
+        "30_45_25": 0.49251
+      },
+      "features": [
+        "z_inv_rank",
+        "z_ice",
+        "diff0_ice",
+        "ice_cov_flag",
+        "z_gl",
+        "diff0_gl",
+        "gl_cov_flag",
+        "z_ice_gl_prod",
+        "z_ice_gl_min",
+        "z_phys",
+        "excl_gain",
+        "excl_loss",
+        "excl_net",
+        "excl_n_peaks",
+        "excl_ce_consist",
+        "excl_pol_agree",
+        "tan_to_g0"
+      ]
+    },
+    "V54_Forward_Phys_Blend50": {
+      "cohorts": {
+        "class1": {
+          "metrics": {
+            "n": 180,
+            "mrr25": 0.429472,
+            "r1": 0.377778,
+            "r5": 0.5,
+            "r25": 0.55,
+            "same_fm_miss_of_top25_hits": 29,
+            "total_top25_miss_of_hits": 31,
+            "strata": {
+              "enveda180_timstof": {
+                "n": 90,
+                "mrr25": 0.062299,
+                "r1": 0.011111,
+                "r5": 0.144444,
+                "r25": 0.2
+              },
+              "np_public_libs": {
+                "n": 90,
+                "mrr25": 0.796645,
+                "r1": 0.744444,
+                "r5": 0.855556,
+                "r25": 0.9
+              }
+            }
+          },
+          "vs_0514": {
+            "delta_mrr": 0.008806,
+            "ci95": [
+              0.001632,
+              0.01853
+            ],
+            "p_win": 0.9975,
+            "improved_mols": 12,
+            "regressed_mols": 4,
+            "unchanged_mols": 164
+          }
+        },
+        "class2": {
+          "metrics": {
+            "n": 394,
+            "mrr25": 0.781324,
+            "r1": 0.705584,
+            "r5": 0.880711,
+            "r25": 0.949239,
+            "same_fm_miss_of_top25_hits": 87,
+            "total_top25_miss_of_hits": 96,
+            "strata": {
+              "enveda180_timstof": {
+                "n": 199,
+                "mrr25": 0.850567,
+                "r1": 0.78392,
+                "r5": 0.944724,
+                "r25": 1.0
+              },
+              "enveda_np_timstof": {
+                "n": 18,
+                "mrr25": 0.972222,
+                "r1": 0.944444,
+                "r5": 1.0,
+                "r25": 1.0
+              },
+              "np_public_libs": {
+                "n": 177,
+                "mrr25": 0.684062,
+                "r1": 0.59322,
+                "r5": 0.79661,
+                "r25": 0.887006
+              }
+            }
+          },
+          "vs_0514": {
+            "delta_mrr": 0.00652,
+            "ci95": [
+              -0.000658,
+              0.014304
+            ],
+            "p_win": 0.9585,
+            "improved_mols": 24,
+            "regressed_mols": 15,
+            "unchanged_mols": 355
+          }
+        },
+        "class3": {
+          "metrics": {
+            "n": 199,
+            "mrr25": 0.065721,
+            "r1": 0.025126,
+            "r5": 0.115578,
+            "r25": 0.190955,
+            "same_fm_miss_of_top25_hits": 32,
+            "total_top25_miss_of_hits": 33,
+            "strata": {
+              "class3_hard_np": {
+                "n": 99,
+                "mrr25": 0.112914,
+                "r1": 0.050505,
+                "r5": 0.171717,
+                "r25": 0.323232
+              },
+              "class3_vt_reachable": {
+                "n": 100,
+                "mrr25": 0.019,
+                "r1": 0.0,
+                "r5": 0.06,
+                "r25": 0.06
+              }
+            }
+          },
+          "vs_0514": {
+            "delta_mrr": 0.003946,
+            "ci95": [
+              0.000821,
+              0.00832
+            ],
+            "p_win": 0.9975,
+            "improved_mols": 14,
+            "regressed_mols": 5,
+            "unchanged_mols": 180
+          }
+        }
+      },
+      "mixtures": {
+        "25_40_35": 0.4429,
+        "20_50_30": 0.49627,
+        "30_45_25": 0.49687
+      },
+      "features": [
+        "z_inv_rank",
+        "z_ice",
+        "diff0_ice",
+        "ice_cov_flag",
+        "z_gl",
+        "diff0_gl",
+        "gl_cov_flag",
+        "z_ice_gl_prod",
+        "z_ice_gl_min",
+        "z_phys",
+        "excl_gain",
+        "excl_loss",
+        "excl_net",
+        "excl_n_peaks",
+        "excl_ce_consist",
+        "excl_pol_agree",
+        "tan_to_g0"
+      ]
+    },
+    "V54_Forward_Phys_Saner_LR": {
+      "cohorts": {
+        "class1": {
+          "metrics": {
+            "n": 180,
+            "mrr25": 0.432962,
+            "r1": 0.377778,
+            "r5": 0.5,
+            "r25": 0.55,
+            "same_fm_miss_of_top25_hits": 29,
+            "total_top25_miss_of_hits": 31,
+            "strata": {
+              "enveda180_timstof": {
+                "n": 90,
+                "mrr25": 0.06472,
+                "r1": 0.011111,
+                "r5": 0.133333,
+                "r25": 0.2
+              },
+              "np_public_libs": {
+                "n": 90,
+                "mrr25": 0.801204,
+                "r1": 0.744444,
+                "r5": 0.866667,
+                "r25": 0.9
+              }
+            }
+          },
+          "vs_0514": {
+            "delta_mrr": 0.012295,
+            "ci95": [
+              0.003449,
+              0.023825
+            ],
+            "p_win": 0.9985,
+            "improved_mols": 14,
+            "regressed_mols": 3,
+            "unchanged_mols": 163
+          }
+        },
+        "class2": {
+          "metrics": {
+            "n": 394,
+            "mrr25": 0.778277,
+            "r1": 0.703046,
+            "r5": 0.875635,
+            "r25": 0.949239,
+            "same_fm_miss_of_top25_hits": 88,
+            "total_top25_miss_of_hits": 97,
+            "strata": {
+              "enveda180_timstof": {
+                "n": 199,
+                "mrr25": 0.8519,
+                "r1": 0.78392,
+                "r5": 0.954774,
+                "r25": 1.0
+              },
+              "enveda_np_timstof": {
+                "n": 18,
+                "mrr25": 0.972222,
+                "r1": 0.944444,
+                "r5": 1.0,
+                "r25": 1.0
+              },
+              "np_public_libs": {
+                "n": 177,
+                "mrr25": 0.67578,
+                "r1": 0.587571,
+                "r5": 0.774011,
+                "r25": 0.887006
+              }
+            }
+          },
+          "vs_0514": {
+            "delta_mrr": 0.003473,
+            "ci95": [
+              -0.005595,
+              0.013145
+            ],
+            "p_win": 0.761,
+            "improved_mols": 26,
+            "regressed_mols": 25,
+            "unchanged_mols": 343
+          }
+        },
+        "class3": {
+          "metrics": {
+            "n": 199,
+            "mrr25": 0.064205,
+            "r1": 0.025126,
+            "r5": 0.105528,
+            "r25": 0.190955,
+            "same_fm_miss_of_top25_hits": 32,
+            "total_top25_miss_of_hits": 33,
+            "strata": {
+              "class3_hard_np": {
+                "n": 99,
+                "mrr25": 0.110203,
+                "r1": 0.050505,
+                "r5": 0.161616,
+                "r25": 0.323232
+              },
+              "class3_vt_reachable": {
+                "n": 100,
+                "mrr25": 0.018667,
+                "r1": 0.0,
+                "r5": 0.05,
+                "r25": 0.06
+              }
+            }
+          },
+          "vs_0514": {
+            "delta_mrr": 0.00243,
+            "ci95": [
+              -0.000404,
+              0.006379
+            ],
+            "p_win": 0.9405,
+            "improved_mols": 11,
+            "regressed_mols": 7,
+            "unchanged_mols": 181
+          }
+        }
+      },
+      "mixtures": {
+        "25_40_35": 0.44202,
+        "20_50_30": 0.49499,
+        "30_45_25": 0.49616
+      },
+      "features": [
+        "z_inv_rank",
+        "z_ice",
+        "diff0_ice",
+        "ice_cov_flag",
+        "z_gl",
+        "diff0_gl",
+        "gl_cov_flag",
+        "z_ice_gl_prod",
+        "z_ice_gl_min",
+        "z_phys",
+        "excl_gain",
+        "excl_loss",
+        "excl_net",
+        "excl_n_peaks",
+        "excl_ce_consist",
+        "excl_pol_agree",
+        "tan_to_g0",
+        "z_pub",
+        "z_pub_cos"
+      ]
+    },
+    "V54_Forward_Phys_Saner_LGB": {
+      "cohorts": {
+        "class1": {
+          "metrics": {
+            "n": 180,
+            "mrr25": 0.433994,
+            "r1": 0.377778,
+            "r5": 0.5,
+            "r25": 0.55,
+            "same_fm_miss_of_top25_hits": 29,
+            "total_top25_miss_of_hits": 31,
+            "strata": {
+              "enveda180_timstof": {
+                "n": 90,
+                "mrr25": 0.070613,
+                "r1": 0.011111,
+                "r5": 0.144444,
+                "r25": 0.2
+              },
+              "np_public_libs": {
+                "n": 90,
+                "mrr25": 0.797374,
+                "r1": 0.744444,
+                "r5": 0.855556,
+                "r25": 0.9
+              }
+            }
+          },
+          "vs_0514": {
+            "delta_mrr": 0.013327,
+            "ci95": [
+              0.000424,
+              0.02804
+            ],
+            "p_win": 0.978,
+            "improved_mols": 17,
+            "regressed_mols": 6,
+            "unchanged_mols": 157
+          }
+        },
+        "class2": {
+          "metrics": {
+            "n": 394,
+            "mrr25": 0.787696,
+            "r1": 0.708122,
+            "r5": 0.895939,
+            "r25": 0.949239,
+            "same_fm_miss_of_top25_hits": 86,
+            "total_top25_miss_of_hits": 95,
+            "strata": {
+              "enveda180_timstof": {
+                "n": 199,
+                "mrr25": 0.866367,
+                "r1": 0.798995,
+                "r5": 0.969849,
+                "r25": 1.0
+              },
+              "enveda_np_timstof": {
+                "n": 18,
+                "mrr25": 0.972222,
+                "r1": 0.944444,
+                "r5": 1.0,
+                "r25": 1.0
+              },
+              "np_public_libs": {
+                "n": 177,
+                "mrr25": 0.680481,
+                "r1": 0.581921,
+                "r5": 0.80226,
+                "r25": 0.887006
+              }
+            }
+          },
+          "vs_0514": {
+            "delta_mrr": 0.012892,
+            "ci95": [
+              0.002168,
+              0.024349
+            ],
+            "p_win": 0.9915,
+            "improved_mols": 39,
+            "regressed_mols": 23,
+            "unchanged_mols": 332
+          }
+        },
+        "class3": {
+          "metrics": {
+            "n": 199,
+            "mrr25": 0.065555,
+            "r1": 0.025126,
+            "r5": 0.115578,
+            "r25": 0.190955,
+            "same_fm_miss_of_top25_hits": 32,
+            "total_top25_miss_of_hits": 33,
+            "strata": {
+              "class3_hard_np": {
+                "n": 99,
+                "mrr25": 0.11157,
+                "r1": 0.050505,
+                "r5": 0.181818,
+                "r25": 0.323232
+              },
+              "class3_vt_reachable": {
+                "n": 100,
+                "mrr25": 0.02,
+                "r1": 0.0,
+                "r5": 0.05,
+                "r25": 0.06
+              }
+            }
+          },
+          "vs_0514": {
+            "delta_mrr": 0.00378,
+            "ci95": [
+              -0.000258,
+              0.008531
+            ],
+            "p_win": 0.968,
+            "improved_mols": 15,
+            "regressed_mols": 7,
+            "unchanged_mols": 177
+          }
+        }
+      },
+      "mixtures": {
+        "25_40_35": 0.44652,
+        "20_50_30": 0.50031,
+        "30_45_25": 0.50105
+      },
+      "features": [
+        "z_inv_rank",
+        "z_ice",
+        "diff0_ice",
+        "ice_cov_flag",
+        "z_gl",
+        "diff0_gl",
+        "gl_cov_flag",
+        "z_ice_gl_prod",
+        "z_ice_gl_min",
+        "z_phys",
+        "excl_gain",
+        "excl_loss",
+        "excl_net",
+        "excl_n_peaks",
+        "excl_ce_consist",
+        "excl_pol_agree",
+        "tan_to_g0",
+        "z_pub",
+        "z_pub_cos"
+      ]
+    },
+    "V54_Forward_Phys_Saner_Blend50": {
+      "cohorts": {
+        "class1": {
+          "metrics": {
+            "n": 180,
+            "mrr25": 0.436569,
+            "r1": 0.383333,
+            "r5": 0.5,
+            "r25": 0.55,
+            "same_fm_miss_of_top25_hits": 28,
+            "total_top25_miss_of_hits": 30,
+            "strata": {
+              "enveda180_timstof": {
+                "n": 90,
+                "mrr25": 0.065689,
+                "r1": 0.011111,
+                "r5": 0.133333,
+                "r25": 0.2
+              },
+              "np_public_libs": {
+                "n": 90,
+                "mrr25": 0.807449,
+                "r1": 0.755556,
+                "r5": 0.866667,
+                "r25": 0.9
+              }
+            }
+          },
+          "vs_0514": {
+            "delta_mrr": 0.015903,
+            "ci95": [
+              0.005967,
+              0.028713
+            ],
+            "p_win": 1.0,
+            "improved_mols": 16,
+            "regressed_mols": 2,
+            "unchanged_mols": 162
+          }
+        },
+        "class2": {
+          "metrics": {
+            "n": 394,
+            "mrr25": 0.7859,
+            "r1": 0.708122,
+            "r5": 0.893401,
+            "r25": 0.949239,
+            "same_fm_miss_of_top25_hits": 86,
+            "total_top25_miss_of_hits": 95,
+            "strata": {
+              "enveda180_timstof": {
+                "n": 199,
+                "mrr25": 0.860982,
+                "r1": 0.79397,
+                "r5": 0.969849,
+                "r25": 1.0
+              },
+              "enveda_np_timstof": {
+                "n": 18,
+                "mrr25": 0.972222,
+                "r1": 0.944444,
+                "r5": 1.0,
+                "r25": 1.0
+              },
+              "np_public_libs": {
+                "n": 177,
+                "mrr25": 0.682539,
+                "r1": 0.587571,
+                "r5": 0.79661,
+                "r25": 0.887006
+              }
+            }
+          },
+          "vs_0514": {
+            "delta_mrr": 0.011096,
+            "ci95": [
+              0.00184,
+              0.020549
+            ],
+            "p_win": 0.9905,
+            "improved_mols": 33,
+            "regressed_mols": 16,
+            "unchanged_mols": 345
+          }
+        },
+        "class3": {
+          "metrics": {
+            "n": 199,
+            "mrr25": 0.065759,
+            "r1": 0.025126,
+            "r5": 0.110553,
+            "r25": 0.190955,
+            "same_fm_miss_of_top25_hits": 32,
+            "total_top25_miss_of_hits": 33,
+            "strata": {
+              "class3_hard_np": {
+                "n": 99,
+                "mrr25": 0.111643,
+                "r1": 0.050505,
+                "r5": 0.161616,
+                "r25": 0.323232
+              },
+              "class3_vt_reachable": {
+                "n": 100,
+                "mrr25": 0.020333,
+                "r1": 0.0,
+                "r5": 0.06,
+                "r25": 0.06
+              }
+            }
+          },
+          "vs_0514": {
+            "delta_mrr": 0.003984,
+            "ci95": [
+              9.7e-05,
+              0.008931
+            ],
+            "p_win": 0.978,
+            "improved_mols": 12,
+            "regressed_mols": 6,
+            "unchanged_mols": 181
+          }
+        }
+      },
+      "mixtures": {
+        "25_40_35": 0.44652,
+        "20_50_30": 0.49999,
+        "30_45_25": 0.50107
+      },
+      "features": [
+        "z_inv_rank",
+        "z_ice",
+        "diff0_ice",
+        "ice_cov_flag",
+        "z_gl",
+        "diff0_gl",
+        "gl_cov_flag",
+        "z_ice_gl_prod",
+        "z_ice_gl_min",
+        "z_phys",
+        "excl_gain",
+        "excl_loss",
+        "excl_net",
+        "excl_n_peaks",
+        "excl_ce_consist",
+        "excl_pol_agree",
+        "tan_to_g0",
+        "z_pub",
+        "z_pub_cos"
+      ]
+    },
+    "V54_Base_NoExclAgree_LR": {
+      "cohorts": {
+        "class1": {
+          "metrics": {
+            "n": 180,
+            "mrr25": 0.433888,
+            "r1": 0.377778,
+            "r5": 0.5,
+            "r25": 0.55,
+            "same_fm_miss_of_top25_hits": 29,
+            "total_top25_miss_of_hits": 31,
+            "strata": {
+              "enveda180_timstof": {
+                "n": 90,
+                "mrr25": 0.066572,
+                "r1": 0.011111,
+                "r5": 0.133333,
+                "r25": 0.2
+              },
+              "np_public_libs": {
+                "n": 90,
+                "mrr25": 0.801204,
+                "r1": 0.744444,
+                "r5": 0.866667,
+                "r25": 0.9
+              }
+            }
+          },
+          "vs_0514": {
+            "delta_mrr": 0.013221,
+            "ci95": [
+              0.003927,
+              0.025077
+            ],
+            "p_win": 0.9995,
+            "improved_mols": 14,
+            "regressed_mols": 3,
+            "unchanged_mols": 163
+          }
+        },
+        "class2": {
+          "metrics": {
+            "n": 394,
+            "mrr25": 0.777457,
+            "r1": 0.703046,
+            "r5": 0.878173,
+            "r25": 0.949239,
+            "same_fm_miss_of_top25_hits": 88,
+            "total_top25_miss_of_hits": 97,
+            "strata": {
+              "enveda180_timstof": {
+                "n": 199,
+                "mrr25": 0.850658,
+                "r1": 0.78392,
+                "r5": 0.964824,
+                "r25": 1.0
+              },
+              "enveda_np_timstof": {
+                "n": 18,
+                "mrr25": 0.972222,
+                "r1": 0.944444,
+                "r5": 1.0,
+                "r25": 1.0
+              },
+              "np_public_libs": {
+                "n": 177,
+                "mrr25": 0.675352,
+                "r1": 0.587571,
+                "r5": 0.768362,
+                "r25": 0.887006
+              }
+            }
+          },
+          "vs_0514": {
+            "delta_mrr": 0.002653,
+            "ci95": [
+              -0.006958,
+              0.012407
+            ],
+            "p_win": 0.701,
+            "improved_mols": 26,
+            "regressed_mols": 26,
+            "unchanged_mols": 342
+          }
+        },
+        "class3": {
+          "metrics": {
+            "n": 199,
+            "mrr25": 0.064681,
+            "r1": 0.025126,
+            "r5": 0.110553,
+            "r25": 0.190955,
+            "same_fm_miss_of_top25_hits": 32,
+            "total_top25_miss_of_hits": 33,
+            "strata": {
+              "class3_hard_np": {
+                "n": 99,
+                "mrr25": 0.110318,
+                "r1": 0.050505,
+                "r5": 0.161616,
+                "r25": 0.323232
+              },
+              "class3_vt_reachable": {
+                "n": 100,
+                "mrr25": 0.0195,
+                "r1": 0.0,
+                "r5": 0.06,
+                "r25": 0.06
+              }
+            }
+          },
+          "vs_0514": {
+            "delta_mrr": 0.002906,
+            "ci95": [
+              6.1e-05,
+              0.006901
+            ],
+            "p_win": 0.98,
+            "improved_mols": 12,
+            "regressed_mols": 6,
+            "unchanged_mols": 181
+          }
+        }
+      },
+      "mixtures": {
+        "25_40_35": 0.44209,
+        "20_50_30": 0.49491,
+        "30_45_25": 0.49619
+      },
+      "features": [
+        "z_inv_rank",
+        "z_ice",
+        "diff0_ice",
+        "ice_cov_flag",
+        "z_gl",
+        "diff0_gl",
+        "gl_cov_flag",
+        "z_ice_gl_prod",
+        "z_ice_gl_min",
+        "z_phys",
+        "excl_gain",
+        "excl_loss",
+        "excl_net",
+        "excl_n_peaks",
+        "tan_to_g0",
+        "z_pub",
+        "z_pub_cos"
+      ]
+    },
+    "V54_Base_NoExclAgree_LGB": {
+      "cohorts": {
+        "class1": {
+          "metrics": {
+            "n": 180,
+            "mrr25": 0.431612,
+            "r1": 0.372222,
+            "r5": 0.505556,
+            "r25": 0.55,
+            "same_fm_miss_of_top25_hits": 30,
+            "total_top25_miss_of_hits": 32,
+            "strata": {
+              "enveda180_timstof": {
+                "n": 90,
+                "mrr25": 0.062609,
+                "r1": 0.0,
+                "r5": 0.144444,
+                "r25": 0.2
+              },
+              "np_public_libs": {
+                "n": 90,
+                "mrr25": 0.800615,
+                "r1": 0.744444,
+                "r5": 0.866667,
+                "r25": 0.9
+              }
+            }
+          },
+          "vs_0514": {
+            "delta_mrr": 0.010946,
+            "ci95": [
+              0.000664,
+              0.022784
+            ],
+            "p_win": 0.981,
+            "improved_mols": 17,
+            "regressed_mols": 4,
+            "unchanged_mols": 159
+          }
+        },
+        "class2": {
+          "metrics": {
+            "n": 394,
+            "mrr25": 0.792265,
+            "r1": 0.713198,
+            "r5": 0.895939,
+            "r25": 0.949239,
+            "same_fm_miss_of_top25_hits": 84,
+            "total_top25_miss_of_hits": 93,
+            "strata": {
+              "enveda180_timstof": {
+                "n": 199,
+                "mrr25": 0.875224,
+                "r1": 0.809045,
+                "r5": 0.964824,
+                "r25": 1.0
+              },
+              "enveda_np_timstof": {
+                "n": 18,
+                "mrr25": 0.972222,
+                "r1": 0.944444,
+                "r5": 1.0,
+                "r25": 1.0
+              },
+              "np_public_libs": {
+                "n": 177,
+                "mrr25": 0.680694,
+                "r1": 0.581921,
+                "r5": 0.80791,
+                "r25": 0.887006
+              }
+            }
+          },
+          "vs_0514": {
+            "delta_mrr": 0.017461,
+            "ci95": [
+              0.005296,
+              0.029841
+            ],
+            "p_win": 1.0,
+            "improved_mols": 40,
+            "regressed_mols": 20,
+            "unchanged_mols": 334
+          }
+        },
+        "class3": {
+          "metrics": {
+            "n": 199,
+            "mrr25": 0.061417,
+            "r1": 0.020101,
+            "r5": 0.115578,
+            "r25": 0.190955,
+            "same_fm_miss_of_top25_hits": 33,
+            "total_top25_miss_of_hits": 34,
+            "strata": {
+              "class3_hard_np": {
+                "n": 99,
+                "mrr25": 0.10241,
+                "r1": 0.040404,
+                "r5": 0.171717,
+                "r25": 0.323232
+              },
+              "class3_vt_reachable": {
+                "n": 100,
+                "mrr25": 0.020833,
+                "r1": 0.0,
+                "r5": 0.06,
+                "r25": 0.06
+              }
+            }
+          },
+          "vs_0514": {
+            "delta_mrr": -0.000358,
+            "ci95": [
+              -0.009281,
+              0.006385
+            ],
+            "p_win": 0.514,
+            "improved_mols": 13,
+            "regressed_mols": 9,
+            "unchanged_mols": 177
+          }
+        }
+      },
+      "mixtures": {
+        "25_40_35": 0.4463,
+        "20_50_30": 0.50088,
+        "30_45_25": 0.50136
+      },
+      "features": [
+        "z_inv_rank",
+        "z_ice",
+        "diff0_ice",
+        "ice_cov_flag",
+        "z_gl",
+        "diff0_gl",
+        "gl_cov_flag",
+        "z_ice_gl_prod",
+        "z_ice_gl_min",
+        "z_phys",
+        "excl_gain",
+        "excl_loss",
+        "excl_net",
+        "excl_n_peaks",
+        "tan_to_g0",
+        "z_pub",
+        "z_pub_cos"
+      ]
+    },
+    "V54_Base_NoExclAgree_Blend50": {
+      "cohorts": {
+        "class1": {
+          "metrics": {
+            "n": 180,
+            "mrr25": 0.43449,
+            "r1": 0.377778,
+            "r5": 0.505556,
+            "r25": 0.55,
+            "same_fm_miss_of_top25_hits": 29,
+            "total_top25_miss_of_hits": 31,
+            "strata": {
+              "enveda180_timstof": {
+                "n": 90,
+                "mrr25": 0.061332,
+                "r1": 0.0,
+                "r5": 0.144444,
+                "r25": 0.2
+              },
+              "np_public_libs": {
+                "n": 90,
+                "mrr25": 0.807648,
+                "r1": 0.755556,
+                "r5": 0.866667,
+                "r25": 0.9
+              }
+            }
+          },
+          "vs_0514": {
+            "delta_mrr": 0.013824,
+            "ci95": [
+              0.005427,
+              0.024146
+            ],
+            "p_win": 1.0,
+            "improved_mols": 17,
+            "regressed_mols": 3,
+            "unchanged_mols": 160
+          }
+        },
+        "class2": {
+          "metrics": {
+            "n": 394,
+            "mrr25": 0.78476,
+            "r1": 0.705584,
+            "r5": 0.895939,
+            "r25": 0.949239,
+            "same_fm_miss_of_top25_hits": 87,
+            "total_top25_miss_of_hits": 96,
+            "strata": {
+              "enveda180_timstof": {
+                "n": 199,
+                "mrr25": 0.85793,
+                "r1": 0.788945,
+                "r5": 0.969849,
+                "r25": 1.0
+              },
+              "enveda_np_timstof": {
+                "n": 18,
+                "mrr25": 0.972222,
+                "r1": 0.944444,
+                "r5": 1.0,
+                "r25": 1.0
+              },
+              "np_public_libs": {
+                "n": 177,
+                "mrr25": 0.683432,
+                "r1": 0.587571,
+                "r5": 0.80226,
+                "r25": 0.887006
+              }
+            }
+          },
+          "vs_0514": {
+            "delta_mrr": 0.009956,
+            "ci95": [
+              0.001408,
+              0.01868
+            ],
+            "p_win": 0.992,
+            "improved_mols": 32,
+            "regressed_mols": 16,
+            "unchanged_mols": 346
+          }
+        },
+        "class3": {
+          "metrics": {
+            "n": 199,
+            "mrr25": 0.06574,
+            "r1": 0.025126,
+            "r5": 0.110553,
+            "r25": 0.190955,
+            "same_fm_miss_of_top25_hits": 32,
+            "total_top25_miss_of_hits": 33,
+            "strata": {
+              "class3_hard_np": {
+                "n": 99,
+                "mrr25": 0.111606,
+                "r1": 0.050505,
+                "r5": 0.161616,
+                "r25": 0.323232
+              },
+              "class3_vt_reachable": {
+                "n": 100,
+                "mrr25": 0.020333,
+                "r1": 0.0,
+                "r5": 0.06,
+                "r25": 0.06
+              }
+            }
+          },
+          "vs_0514": {
+            "delta_mrr": 0.003966,
+            "ci95": [
+              0.000211,
+              0.008753
+            ],
+            "p_win": 0.98,
+            "improved_mols": 11,
+            "regressed_mols": 7,
+            "unchanged_mols": 181
+          }
+        }
+      },
+      "mixtures": {
+        "25_40_35": 0.44554,
+        "20_50_30": 0.499,
+        "30_45_25": 0.49992
+      },
+      "features": [
+        "z_inv_rank",
+        "z_ice",
+        "diff0_ice",
+        "ice_cov_flag",
+        "z_gl",
+        "diff0_gl",
+        "gl_cov_flag",
+        "z_ice_gl_prod",
+        "z_ice_gl_min",
+        "z_phys",
+        "excl_gain",
+        "excl_loss",
+        "excl_net",
+        "excl_n_peaks",
+        "tan_to_g0",
+        "z_pub",
+        "z_pub_cos"
+      ]
+    }
+  }
+}
