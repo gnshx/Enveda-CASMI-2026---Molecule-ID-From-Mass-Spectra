@@ -112,7 +112,7 @@ if __name__ == '__main__' or 'ROOT' in globals() or _G524Path('/kaggle/working/s
 
 
 def build_notebook() -> Path:
-    src_nb = ROOT / "experiments/phase4_runs/omer_0524_unpacked.ipynb"
+    src_nb = ROOT / "public_baselines/omer_0524/casmi26-lb-0-524-rerank-only-where-it-helps.ipynb"
     out_nb = ROOT / "experiments/phase4_runs/gated524_challenger.ipynb"
     cell_py = ROOT / "experiments/phase4_runs/gated524_cell.py"
 
