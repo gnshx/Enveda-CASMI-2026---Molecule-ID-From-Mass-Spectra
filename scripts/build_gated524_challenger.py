@@ -106,8 +106,7 @@ def _gated524_apply(work_dir: str | None = None) -> dict:
     return audit
 
 if __name__ == '__main__' or 'ROOT' in globals() or _G524Path('/kaggle/working/submission.csv').is_file():
-    if _G524Path('/kaggle/working/submission_c25_snapshot.csv').is_file():
-        _gated524_apply()
+    _gated524_apply()
 """.strip()
 
 
@@ -142,14 +141,15 @@ def verify_parity() -> None:
         # Stage snapshots cleanly from existing run artifacts without altering original submission.csv
         c25_src = w / "stage_submissions/after_cell_25.csv"
         c40_src = w / "stage_submissions/after_cell_40.csv"
+        if not c25_src.is_file():
+            raise FileNotFoundError(f"[{cohort}] missing required snapshot: {c25_src}")
         if not c40_src.is_file():
-            c40_src = w / "submission.csv"
+            raise FileNotFoundError(f"[{cohort}] missing required snapshot: {c40_src}")
         (w / "submission_c25_snapshot.csv").write_text(c25_src.read_text())
         (w / "submission_c40_snapshot.csv").write_text(c40_src.read_text())
         froz_dst = w / "frozen_candidate_evidence.parquet"
-        froz_existed = froz_dst.is_file()
-        if not froz_existed:
-            froz_dst.write_bytes((ROOT / w514 / "frozen_candidate_evidence.parquet").read_bytes())
+        if not froz_dst.is_file():
+            raise FileNotFoundError(f"[{cohort}] missing required 0524 evidence (no 0514 fallback allowed): {froz_dst}")
 
         orig_sub = (w / "submission.csv").read_text()
         try:
@@ -162,8 +162,6 @@ def verify_parity() -> None:
             (w / "submission_c25_snapshot.csv").unlink(missing_ok=True)
             (w / "submission_c40_snapshot.csv").unlink(missing_ok=True)
             (w / "gated524_audit.json").unlink(missing_ok=True)
-            if not froz_existed:
-                froz_dst.unlink(missing_ok=True)
 
 
 if __name__ == "__main__":
