@@ -80,3 +80,6 @@ experiments/phase4_runs/v54_np_v53s_cv/*
 !experiments/phase4_runs/v56_v58_c3dev/
 experiments/phase4_runs/v56_v58_c3dev/*
 !experiments/phase4_runs/v56_v58_c3dev/summary.json
+
+# Downloaded Kaggle kernel output artifacts
+submissions/*/kaggle_output/
