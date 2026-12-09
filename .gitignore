@@ -71,6 +71,7 @@ experiments/phase4_runs/*
 !experiments/phase4_runs/v54_np_cell30.py
 !experiments/phase4_runs/v54_np_lr_model.json
 !experiments/phase4_runs/gated524_cell.py
+!experiments/phase4_runs/v61_listwise_model.json
 !experiments/phase4_runs/v54_np_cv/
 experiments/phase4_runs/v54_np_cv/*
 !experiments/phase4_runs/v54_np_cv/summary.json
